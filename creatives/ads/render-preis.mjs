@@ -27,19 +27,18 @@ const rough = (n = 28) =>
   }).join(",")})`;
 
 const LOOKS = {
-  // Spartacus: Montserrat Black, klar & modern, Regenbogen-Linie, weiße Pille mit Regenbogenrand
+  // Spartacus: zurückhaltend & hochwertig – Montserrat, weiß mit weichem Schatten (wie die Bestands-Ads),
+  // feine Regenbogen-Haarlinie, kleiner Preis-Block. Keine Boxen/Etiketten.
   spartacus: ({ l1, l2, sub, price, incl }) => `
-<style>.t{position:absolute;left:56px;right:56px;top:64px}
-.t h1{font-family:Montserrat;font-weight:900;font-size:84px;line-height:1.02;letter-spacing:-.02em;color:#fff;-webkit-text-stroke:12px #14213d;paint-order:stroke fill}
-.t .brand{display:inline-block;font-weight:900;font-size:40px;letter-spacing:.06em;color:#fff;background:#14213d;padding:12px 24px;border-radius:12px;margin-bottom:22px}
-.t .brand span{background:${RAINBOW_CSS};-webkit-background-clip:text;color:transparent}
-.t .rbl{width:220px;height:12px;border-radius:6px;background:${RAINBOW_CSS};margin:22px 0 18px}
-.t .sub{display:inline-block;background:#14213d;color:#fff;font-weight:800;font-size:34px;padding:10px 22px;border-radius:10px}
-.pr{position:absolute;left:50%;bottom:72px;transform:translateX(-50%);padding:5px;border-radius:80px;background:${RAINBOW_CSS}}
-.pr div{background:#fff;color:#14213d;border-radius:80px;padding:12px 34px;white-space:nowrap;font-weight:700;font-size:28px}
-.pr b{font-weight:900;font-size:46px;margin:0 8px}</style>
-<div class="t"><div class="brand">SPARTACUS <span>GAY CRUISE</span> 2027</div><h1>${l1}<br>${l2}</h1><div class="rbl"></div><div class="sub">${sub}</div></div>
-<div class="pr"><div>ab<b>${price}</b>· inkl. ${incl}</div></div>`,
+<style>.t{position:absolute;left:72px;right:72px;top:80px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.55),0 2px 20px rgba(0,0,0,.5)}
+.t .k{font-weight:700;font-size:30px;letter-spacing:.28em}
+.t .hl{width:120px;height:5px;border-radius:3px;background:${RAINBOW_CSS};margin:20px 0 24px}
+.t h1{font-weight:800;font-size:92px;line-height:1.02;letter-spacing:-.02em}
+.t .sub{font-weight:700;font-size:34px;margin-top:20px}
+.pr{position:absolute;left:72px;bottom:80px;background:rgba(255,255,255,.94);color:#14213d;border-radius:18px;padding:20px 30px;display:flex;align-items:baseline;gap:12px;white-space:nowrap}
+.pr small{font-weight:600;font-size:28px}.pr b{font-weight:800;font-size:52px;letter-spacing:-.01em}</style>
+<div class="t"><div class="k">SPARTACUS GAY CRUISE 2027</div><div class="hl"></div><h1>${l1}<br>${l2}</h1><div class="sub">${sub}</div></div>
+<div class="pr"><small>ab</small><b>${price}</b><small>p. P. · inkl. ${incl}</small></div>`,
 
   // Schlager: Fredoka rund & fröhlich, weiß mit Navy-Kontur, Pink-Akzent, Preis als pinker Kreis-Sticker
   schlager: ({ l1, l2, sub, price, incl, size = 116 }) => `
@@ -87,10 +86,10 @@ const ad = ({ name, style, photo, pos, ...t }) => ({
 });
 
 const posts = [
-  ad({ name: "ad-sp-1-sonnenuntergang", style: "spartacus", photo: "sunset-deck.jpg", pos: "55% 60%",
-    l1: "Party bei", l2: "Sonnenuntergang!", sub: "15.–22.10.2027 · ab Palma de Mallorca", price: "1.349 €", incl: "Vollpension" }),
+  ad({ name: "ad-sp-1-sommer-im-oktober", style: "spartacus", photo: "web-spartacus-oasis-pool.jpg", pos: "40% 62%",
+    l1: "Dein Sommer", l2: "im Oktober.", sub: "15.–22.10.2027 · Mallorca · Spanien · Marokko", price: "1.349 €", incl: "Vollpension" }),
   ad({ name: "ad-sp-2-zu-zweit", style: "spartacus", photo: "px-zwei-maenner-sunset.jpg", pos: "56% 50%",
-    l1: "Sonnenuntergang", l2: "zu zweit.", sub: "Mallorca · Spanien · Marokko", price: "1.349 €", incl: "Vollpension" }),
+    l1: "Sonnenuntergang", l2: "zu zweit.", sub: "Eine Woche Mittelmeer · 15.–22.10.2027", price: "1.349 €", incl: "Vollpension" }),
   ad({ name: "ad-sl-1-stars-live", style: "schlager", photo: "web-sl-250.jpg", pos: "30% 35%",
     l1: "Ihre Stars", l2: "ganz nah!", sub: "Schlager-Seereise 2027", size: 128, price: "1.299 €", incl: "Vollpension" }),
   ad({ name: "ad-sl-2-montenegro", style: "schlager", photo: "web-sl-3.jpg", pos: "55% 60%",
