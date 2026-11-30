@@ -43,12 +43,13 @@ const LOOKS = {
   schlager: ({ l1, l2, sub, price, incl, size = 116 }) => `
 <style>.t{position:absolute;left:40px;right:40px;top:60px;text-align:center}
 .o{font-family:Fredoka;font-weight:700;color:#fff;-webkit-text-stroke:16px #1b1640;paint-order:stroke fill;line-height:1.02}
-.t .a{font-size:${size}px}.t .b{font-size:${size}px;color:#ff5fa2}.t .sub{font-size:46px;-webkit-text-stroke-width:10px;margin-top:14px}
+.t .a{font-size:${size}px}.t .b{font-size:${size}px;color:#ff5fa2}.t .sub{font-size:58px;-webkit-text-stroke-width:12px;margin-top:34px}
 .st{position:absolute;right:56px;bottom:64px;width:300px;height:300px;border-radius:50%;background:#ff5fa2;border:10px solid #fff;color:#fff;transform:rotate(-8deg);
   display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Fredoka;font-weight:700;text-align:center;line-height:1}
 .st small{font-size:38px}.st b{font-size:78px;margin:4px 0}.st i{font-style:normal;font-family:Montserrat;font-size:24px;font-weight:700}</style>
 <div class="t"><div class="o a">${l1}</div><div class="o b">${l2}</div><div class="o sub">${sub}</div></div>
-<div class="st"><small>ab</small><b>${price}</b><i>inkl. ${incl}</i></div>`,
+<div class="st"><small>ab</small><b>${price}</b><i>inkl. ${incl}</i></div>
+<div style="position:absolute;left:22px;bottom:40px;transform:rotate(-90deg);transform-origin:left bottom;color:#fff;font-weight:700;font-size:24px;-webkit-text-stroke:5px rgba(0,0,0,.55);paint-order:stroke fill;white-space:nowrap">© Philipp Kumbier</div>`,
 
   // Karl May: Western – Alfa Slab auf Leder-Band oben, Rost-Akzent, Preis als gezackter Stern
   karlmay: ({ l1, l2, sub, price, incl }) => `
