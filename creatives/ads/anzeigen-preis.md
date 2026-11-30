@@ -13,15 +13,15 @@ Die Preise sind mit den Landingpages abgeglichen.
 **Party bei Sonnenuntergang!**
 > Party bei Sonnenuntergang – eine Woche lang. 🌅🌈 Die Spartacus Gay Cruise 2027 vom 15. bis 22.10. ab Palma de Mallorca: Shows, DJs, Drag und Tea Dances, Vollpension inklusive. Ab 1.349 € p. P.
 
-**Von Mallorca nach Marokko!**
-> Von Mallorca über Barcelona, Valencia, Alicante und Marbella bis nach Tanger. 🚢 Spartacus Gay Cruise 2027, 15.–22.10., ab 1.349 € p. P. inkl. Vollpension.
+**Sonnenuntergang zu zweit.**
+> Sonnenuntergang zu zweit – an Deck, mitten im Mittelmeer. 🌅🌈 Die Spartacus Gay Cruise 2027 führt dich vom 15. bis 22.10. von Mallorca über Spanien bis nach Marokko. Ab 1.349 € p. P. inkl. Vollpension.
 
 ## Schlager-Seereise 2027 (Sie) · ab 1.299 €
 **Ihre Stars ganz nah!**
 > Ihre Lieblingsstars ganz nah – eine Woche lang auf See. 🎤 Über 30 Schlagerstars live an Bord der Costa Deliziosa, Vollpension und Trinkgelder inklusive. 02.–09.10. ab Triest oder 03.–10.10. ab Bari, ab 1.299 € p. P.
 
 **Schlager & Mittelmeer!**
-> Schlager & Mittelmeer: Italien, Montenegro, Griechenland und Albanien in 7 Nächten – jeden Abend mit Live-Konzerten. 🌊🎶 Ab 1.299 € p. P. inkl. Vollpension.
+> Schlager & Mittelmeer: an der Reling stehen, aufs Meer schauen – und abends Live-Konzerte mit über 30 Stars. 🌊🎶 Italien, Montenegro, Griechenland und Albanien in 7 Nächten. Ab 1.299 € p. P. inkl. Vollpension.
 
 ## Karl-May-Spiele Bad Segeberg 2027 (Sie) · 399 €
 **Winnetou live erleben!**
