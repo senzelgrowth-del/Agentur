@@ -31,12 +31,14 @@ const LOOKS = {
   spartacus: ({ l1, l2, sub, price, incl }) => `
 <style>.t{position:absolute;left:56px;right:56px;top:64px}
 .t h1{font-family:Montserrat;font-weight:900;font-size:84px;line-height:1.02;letter-spacing:-.02em;color:#fff;-webkit-text-stroke:12px #14213d;paint-order:stroke fill}
+.t .brand{display:inline-block;font-weight:900;font-size:40px;letter-spacing:.06em;color:#fff;background:#14213d;padding:12px 24px;border-radius:12px;margin-bottom:22px}
+.t .brand span{background:${RAINBOW_CSS};-webkit-background-clip:text;color:transparent}
 .t .rbl{width:220px;height:12px;border-radius:6px;background:${RAINBOW_CSS};margin:22px 0 18px}
 .t .sub{display:inline-block;background:#14213d;color:#fff;font-weight:800;font-size:34px;padding:10px 22px;border-radius:10px}
 .pr{position:absolute;left:50%;bottom:72px;transform:translateX(-50%);padding:5px;border-radius:80px;background:${RAINBOW_CSS}}
-.pr div{background:#fff;color:#14213d;border-radius:80px;padding:14px 42px;white-space:nowrap;font-weight:700;font-size:32px}
-.pr b{font-weight:900;font-size:64px;margin:0 8px}</style>
-<div class="t"><h1>${l1}<br>${l2}</h1><div class="rbl"></div><div class="sub">${sub}</div></div>
+.pr div{background:#fff;color:#14213d;border-radius:80px;padding:12px 34px;white-space:nowrap;font-weight:700;font-size:28px}
+.pr b{font-weight:900;font-size:46px;margin:0 8px}</style>
+<div class="t"><div class="brand">SPARTACUS <span>GAY CRUISE</span> 2027</div><h1>${l1}<br>${l2}</h1><div class="rbl"></div><div class="sub">${sub}</div></div>
 <div class="pr"><div>ab<b>${price}</b>· inkl. ${incl}</div></div>`,
 
   // Schlager: Fredoka rund & fröhlich, weiß mit Navy-Kontur, Pink-Akzent, Preis als pinker Kreis-Sticker
@@ -86,9 +88,9 @@ const ad = ({ name, style, photo, pos, ...t }) => ({
 
 const posts = [
   ad({ name: "ad-sp-1-sonnenuntergang", style: "spartacus", photo: "sunset-deck.jpg", pos: "55% 60%",
-    l1: "Party bei", l2: "Sonnenuntergang!", sub: "Spartacus Gay Cruise · 15.–22.10.2027", price: "1.349 €", incl: "Vollpension" }),
+    l1: "Party bei", l2: "Sonnenuntergang!", sub: "15.–22.10.2027 · ab Palma de Mallorca", price: "1.349 €", incl: "Vollpension" }),
   ad({ name: "ad-sp-2-zu-zweit", style: "spartacus", photo: "px-zwei-maenner-sunset.jpg", pos: "56% 50%",
-    l1: "Sonnenuntergang", l2: "zu zweit.", sub: "Spartacus Gay Cruise · Mallorca bis Marokko", price: "1.349 €", incl: "Vollpension" }),
+    l1: "Sonnenuntergang", l2: "zu zweit.", sub: "Mallorca · Spanien · Marokko", price: "1.349 €", incl: "Vollpension" }),
   ad({ name: "ad-sl-1-stars-live", style: "schlager", photo: "web-sl-250.jpg", pos: "30% 35%",
     l1: "Ihre Stars", l2: "ganz nah!", sub: "Schlager-Seereise 2027", size: 128, price: "1.299 €", incl: "Vollpension" }),
   ad({ name: "ad-sl-2-montenegro", style: "schlager", photo: "web-sl-3.jpg", pos: "55% 60%",
