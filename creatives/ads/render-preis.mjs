@@ -1,4 +1,4 @@
-// Meta-Ads-Creatives mit Preis und Handlungsaufruf (4:5, 1080x1350) – je 2 pro aktiver Kampagne.
+// Meta-Ads-Creatives mit Preis (4:5, 1080x1350), ohne CTA im Bild – CTA kommt über den Meta-Button – je 2 pro aktiver Kampagne.
 // Preise laut Landingpages (Stand 30.11.2026): Spartacus ab 1.349 € (Innenkabine Kat. 2, regulär),
 // Schlager ab 1.299 € (Innenkabine I1, Regular), Karl May 399 €, Danzig ab 789 € (DZ).
 // Regeln: creatives/brand/LEARNINGS.md · Aufruf: node creatives/ads/render-preis.mjs
@@ -33,7 +33,7 @@ const rough = (n = 30) =>
 const spark = (css, col, size = 52) => `<span style="position:absolute;${css};color:${col};font-size:${size}px;line-height:1">★</span>`;
 
 // Handlungsaufruf im Bild (passend zum Meta-Button „Nachricht senden“ / „Mehr dazu“)
-const cta = (css, bg, fg, font = "Montserrat") =>
+const cta = () => ""; const _ctaOld = (css, bg, fg, font = "Montserrat") =>
   `<div style="position:absolute;${css};background:${bg};color:${fg};font-family:${font};font-weight:800;font-size:36px;padding:20px 40px;border-radius:60px;white-space:nowrap">Jetzt anfragen →</div>`;
 
 const posts = [];
@@ -129,7 +129,7 @@ li i{font-style:normal;color:${C.teal};font-size:44px}
 .back{position:absolute;right:-40px;top:470px;width:560px;height:520px;background:${C.sky};clip-path:${blob(26, 0.12)};transform:rotate(6deg)}
 .ph{position:absolute;right:-10px;top:500px;width:520px;height:470px;clip-path:${blob(24, 0.08)};background:url(${img("web-km-einritt.jpg")}) 55% 100%/cover}
 .bus{position:absolute;left:60px;top:870px;width:600px;transform:rotate(-2deg)}
-.f{position:absolute;left:72px;bottom:170px;font-family:Roboto;font-weight:700;font-size:38px}
+.f{position:absolute;left:72px;bottom:70px;font-family:Roboto;font-weight:700;font-size:38px}
 .f span{background:${C.mustard};padding:0 8px}`,
   `<div class="tag">KARL-MAY-SPIELE BAD SEGEBERG 2027</div>
 <div class="l">Alles drin für</div><div class="p">399 €</div>
@@ -148,12 +148,12 @@ add(
 .h1{position:absolute;left:62px;top:150px;font-family:'Alfa Slab One';font-size:106px;line-height:1;color:${C.teal};text-shadow:7px 6px 0 ${C.mustard};transform:rotate(-1.5deg)}
 .h2{position:absolute;left:70px;top:290px;font-family:'Alfa Slab One';font-size:60px;line-height:1}
 .wave{position:absolute;left:68px;top:366px}
-.back{position:absolute;left:80px;top:410px;width:900px;height:560px;background:${C.mustard};clip-path:${blob(30, 0.1)};transform:rotate(-4deg)}
-.ph{position:absolute;left:110px;top:425px;width:860px;height:520px;clip-path:${blob(28, 0.06)};background:url(${img("web-karlmay-feuerwerk.jpg")}) 50% 35%/cover}
-.price{position:absolute;right:46px;top:760px;width:250px;height:250px;background:${C.rust};clip-path:${rough()};transform:rotate(9deg);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.back{position:absolute;left:80px;top:410px;width:900px;height:640px;background:${C.mustard};clip-path:${blob(30, 0.1)};transform:rotate(-4deg)}
+.ph{position:absolute;left:110px;top:430px;width:860px;height:600px;clip-path:${blob(28, 0.06)};background:url(${img("web-karlmay-feuerwerk.jpg")}) 50% 35%/cover}
+.price{position:absolute;right:46px;top:840px;width:260px;height:260px;background:${C.rust};clip-path:${rough()};transform:rotate(9deg);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .price b{font-family:'Alfa Slab One';font-weight:400;font-size:74px;line-height:1}
 .price span{font-family:Roboto;font-weight:700;font-size:30px}
-.f{position:absolute;left:72px;bottom:160px}
+.f{position:absolute;left:72px;bottom:70px}
 .f h2{font-family:'Alfa Slab One';font-weight:400;font-size:52px;line-height:1}
 .f p{font-family:Roboto;font-weight:700;font-size:36px;margin-top:12px;line-height:1.3}
 .f p span{background:${C.sky};padding:0 8px}`,
@@ -170,9 +170,9 @@ ${cta("left:72px;bottom:56px", C.teal, "#fff")}<div class="f"><h2>Reise vom 18.�
 // A · Anstoßen + großer Goldpreis
 add(
   "ad-dz-1-anstossen-789",
-  `.ph{position:absolute;left:0;right:0;top:0;height:700px;background:url(${img("px-anstossen.jpg")}) 50% 35%/cover}
+  `.ph{position:absolute;left:0;right:0;top:0;height:780px;background:url(${img("px-anstossen.jpg")}) 50% 35%/cover}
 body{background:${DZ.ink};color:${DZ.paper}}
-.tx{position:absolute;left:72px;right:72px;top:740px}
+.tx{position:absolute;left:72px;right:72px;top:820px}
 .k{font-weight:800;font-size:30px;letter-spacing:.14em;color:${DZ.accent}}
 h1{font-family:'DM Serif Display';font-weight:400;font-size:96px;line-height:1;margin-top:12px}
 .row{display:flex;align-items:flex-end;justify-content:space-between;margin-top:34px}
@@ -191,7 +191,7 @@ add(
 .top h1{font-family:'DM Serif Display';font-weight:400;font-size:116px;line-height:1}
 .top h1 span{color:${DZ.accent}}
 .top p{font-weight:700;font-size:36px;margin-top:18px}
-.seal{position:absolute;left:50%;bottom:190px;transform:translateX(-50%);width:330px;height:330px;border-radius:50%;background:${DZ.accent};color:${DZ.ink};display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 0 0 10px ${DZ.ink},0 0 0 14px ${DZ.accent}}
+.seal{position:absolute;left:50%;bottom:90px;transform:translateX(-50%);width:330px;height:330px;border-radius:50%;background:${DZ.accent};color:${DZ.ink};display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 0 0 10px ${DZ.ink},0 0 0 14px ${DZ.accent}}
 .seal small{font-weight:700;font-size:30px}
 .seal b{font-family:'DM Serif Display';font-weight:400;font-size:110px;line-height:1}`,
   `<div class="ph"></div><div class="top"><h1>Silvester<br><span>in Danzig</span></h1><p>Galadinner · Open Bar · Heiko &amp; Andy</p></div>

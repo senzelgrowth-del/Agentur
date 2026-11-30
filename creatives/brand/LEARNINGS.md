@@ -25,6 +25,7 @@ Verbindlich für alle künftigen Creatives und Posts. Ergänzt `STYLEGUIDE.md`. 
 - immer derselbe Aufbau bei allen Posts
 - **alte Posts nahezu 1:1 kopieren.** Die alten Posts dienen nur als Inspiration.
 - **Oder-Fragen bei Karl May** (z. B. „Brice oder Klaws?“, „Tag oder Nacht?“)
+- **Buttons/CTA im Bild bei Meta-Ads** („Jetzt anfragen“) – CTA kommt über den Meta-Button
 - **Kommentar-Aufrufe im Bild** („kommentiere 1, 2 oder 3“). Wenn überhaupt, gehören sie in den Text.
 - unklare Botschaften, bei denen man nicht sofort sieht, worum es geht
 
