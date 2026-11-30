@@ -18,6 +18,14 @@ Verbindlich für alle künftigen Creatives und Posts. Ergänzt `STYLEGUIDE.md`. 
 - **Klassischer Prospekt-Stil auf Weiß** (Karl May, Favorit des Kunden): weißer Hintergrund, die Starshine-Bus-Grafik als Overlay, verspielte Farben (Rost #c8532a, Senf #f2b632, Türkis #2a9d8f, Himmelblau #7cc4e8), bewusst leicht unperfekt: unregelmäßig ausgeschnittenes Foto auf einem farbigen Fleck, gewellte Linie, leicht schiefe Elemente, Preis-Stern mit Zacken, Titel mit Farbversatz. Referenz: `organisch/render-r6.mjs` (Posts 3 und 4).
 - **Post-Texte mittellang:** erste Zeile als Aufhänger, dann ein Satz Gefühl, dann die Fakten mit Emojis, am Ende eine klare Aufforderung zur Nachricht. **Ohne Hashtags.** Spartacus wird geduzt, alle anderen Reisen gesiezt.
 
+## 2b. Meta-Ads-Creatives (bewährter Kundenstil)
+- Das Foto füllt die ganze Fläche.
+- Oben steht ein kurzer, kräftiger Titel in zwei Zeilen, weiß mit dunkler Kontur. Die zweite Zeile steht in der Akzentfarbe der Reise (Spartacus komplett weiß).
+- Darunter folgt eine Unterzeile mit Reisename und Datum.
+- Unten sitzt eine dunkle, halbtransparente Preis-Pille mit weißem Rand: „ab X € · inkl. …“.
+- Kein Button und kein CTA im Bild.
+- Referenz: `ads/render-preis.mjs`.
+
 ## 3. Was der Kunde abgelehnt hat
 - dünne, filigrane oder kursive Schriften (Instrument Serif u. ä.), Schwungschriften für Karl May
 - zu billig oder KI-artig: zu viele Elemente, Pillen-Buttons überall, Emojis im Bild, Sprechblasen
