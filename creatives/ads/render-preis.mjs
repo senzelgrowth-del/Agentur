@@ -4,7 +4,7 @@
 // Preise laut Landingpages (30.11.2026). Aufruf: node creatives/ads/render-preis.mjs
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { page, render, imgFrom, RAINBOW_CSS } from "../brand/style/base.mjs";
+import { page, render, imgFrom, RAINBOW_CSS, LOGO } from "../brand/style/base.mjs";
 
 const dir = dirname(fileURLToPath(import.meta.url));
 const img = imgFrom(join(dir, "..", "organisch", "src"));
@@ -102,5 +102,24 @@ const posts = [
   ad({ name: "ad-dz-2-ostsee", style: "danzig", photo: "web-danzig-feuerwerk.jpg", pos: "50% 50%",
     l1: "Silvester", l2: "an der Ostsee", sub: "Danzig · Galadinner · Open Bar", price: "789 €", incl: "Silvestergala" }),
 ];
+
+// Schlager-Ticket-Variante (Partydeck, Preis als pinkes Ticket)
+const credit = `<div style="position:absolute;left:22px;bottom:40px;transform:rotate(-90deg);transform-origin:left bottom;color:#fff;font-weight:700;font-size:24px;-webkit-text-stroke:5px rgba(0,0,0,.55);paint-order:stroke fill;white-space:nowrap">© Philipp Kumbier</div>`;
+posts.push({
+  name: "ad-sl-3-schlager-pur-ticket",
+  html: page(
+    `.ph{position:absolute;inset:0;background:url(${img("web-schlager-deck-party.jpg")}) 45% 65%/cover}
+.o{font-family:Fredoka;font-weight:700;color:#fff;-webkit-text-stroke:16px #1b1640;paint-order:stroke fill;line-height:1.02}
+.t{position:absolute;left:60px;right:60px;top:64px}
+.t .a{font-size:116px}.t .b{font-size:116px;color:#ff5fa2}.t .sub{font-size:58px;-webkit-text-stroke-width:12px;margin-top:34px}
+.ticket{position:absolute;left:60px;bottom:72px;display:flex;background:#ff5fa2;color:#fff;border-radius:22px;overflow:hidden;transform:rotate(-3deg);border:6px solid #fff}
+.ticket .x{padding:24px 34px;font-family:Fredoka;font-weight:700;line-height:1}
+.ticket .x small{display:block;font-size:34px}.ticket .x b{display:block;font-size:96px;margin-top:4px}
+.ticket .y{padding:24px 30px;border-left:5px dashed rgba(255,255,255,.75);font-weight:800;font-size:30px;line-height:1.35;display:flex;align-items:center}`,
+    `<div class="ph"></div><div class="t"><div class="o a">7 Nächte</div><div class="o b">Schlager pur!</div><div class="o sub">Schlager-Seereise 2027</div></div>
+<div class="ticket"><div class="x"><small>ab</small><b>1.299 €</b></div><div class="y">p. P. inkl.<br>Vollpension &amp;<br>Trinkgeldern</div></div>
+<img class="logo" src="${LOGO}" style="right:56px;bottom:72px;width:140px;height:140px">${credit}`,
+  ),
+});
 
 await render(posts, join(dir, "export"));
