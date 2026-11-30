@@ -24,6 +24,11 @@ Verbindlich für alle künftigen Creatives und Posts. Ergänzt `STYLEGUIDE.md`. 
 - Darunter folgt eine Unterzeile mit Reisename und Datum.
 - Unten sitzt eine dunkle, halbtransparente Preis-Pille mit weißem Rand: „ab X € · inkl. …“.
 - Kein Button und kein CTA im Bild.
+- **Jede Kampagne hat einen eigenen Look (`LOOKS` in `ads/render-preis.mjs`):**
+  - Spartacus: Montserrat Black mit Navy-Kontur, Regenbogenlinie, weiße Preis-Pille mit Regenbogenrand
+  - Schlager: Fredoka weiß mit Kontur und pinkem Akzent, Preis als pinker Kreis-Sticker
+  - Karl May: Lederband oben mit Alfa Slab, Preis als gezackter Rost-Stern
+  - Danzig: Nachtblau mit DM Serif und Champagner, Preis als goldenes Siegel
 - Referenz: `ads/render-preis.mjs`.
 
 ## 3. Was der Kunde abgelehnt hat

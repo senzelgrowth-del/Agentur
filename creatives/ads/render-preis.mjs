@@ -9,36 +9,79 @@ import { page, render, imgFrom, RAINBOW_CSS } from "../brand/style/base.mjs";
 const dir = dirname(fileURLToPath(import.meta.url));
 const img = imgFrom(join(dir, "..", "organisch", "src"));
 
-const STYLES = {
+const _STYLES_OLD = {
   spartacus: { font: "Montserrat", weight: 900, stroke: "#14213d", accent: "#ffffff", size: 92 },
   schlager: { font: "Fredoka", weight: 700, stroke: "#1b1640", accent: "#e8508f" },
   danzig: { font: "Fredoka", weight: 700, stroke: "#17121f", accent: "#f2c879" },
   karlmay: { font: "Alfa Slab One", weight: 400, stroke: "#2b1a12", accent: "#f2b632" },
 };
 
-const ad = ({ name, style, photo, pos, l1, l2, sub, price, incl, accent: acc, size }) => {
-  const S = { ...STYLES[style], ...(acc ? { accent: acc } : {}), ...(size ? { size } : {}) };
-  const ol = (px, w) => `font-family:'${S.font}';font-weight:${S.weight};color:#fff;-webkit-text-stroke:${w}px ${S.stroke};paint-order:stroke fill;line-height:1.04;font-size:${px}px`;
-  const accent = S.accent === "rainbow"
-    ? `background:${RAINBOW_CSS};-webkit-background-clip:text;color:transparent;-webkit-text-stroke:0`
-    : `color:${S.accent}`;
-  return {
-    name,
-    html: page(
-      `.ph{position:absolute;inset:0;background:url(${img(photo)}) ${pos}/cover}
-.t{position:absolute;left:40px;right:40px;top:64px;text-align:center}
-.l1{${ol(S.size || 112, 16)}}
-.l2{${ol(S.size || 112, 16)}}
-.l2 span{${accent}}
-.sub{${ol(44, 10)};margin-top:16px}
-.pill{position:absolute;left:50%;bottom:72px;transform:translateX(-50%);display:flex;align-items:baseline;gap:16px;white-space:nowrap;
-  background:rgba(20,22,40,.72);border:3px solid rgba(255,255,255,.85);border-radius:80px;padding:18px 44px;color:#fff;font-weight:700}
-.pill small{font-size:32px}.pill b{font-size:64px;font-weight:900;letter-spacing:-.01em}.pill i{font-style:normal;font-size:32px;opacity:.9}`,
-      `<div class="ph"></div>${style === "spartacus" ? `<div style="position:absolute;left:0;right:0;bottom:0;height:10px;background:${RAINBOW_CSS}"></div>` : ""}<div class="t"><div class="l1">${l1}</div><div class="l2"><span>${l2}</span></div><div class="sub">${sub}</div></div>
-<div class="pill"><small>ab</small><b>${price}</b><i>· inkl. ${incl}</i></div>`,
-    ),
-  };
+// Jede Kampagne mit eigenem Look (Schrift, Farben, Preis-Element) – gleicher Grundaufbau:
+// Foto randlos, Titel oben, Preis unten.
+let seed = 5;
+const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+const rough = (n = 28) =>
+  `polygon(${Array.from({ length: n * 2 }, (_, k) => {
+    const a = (Math.PI * k) / n, r = k % 2 ? 43 + rnd() * 3 : 50;
+    return `${(50 + r * Math.cos(a)).toFixed(1)}% ${(50 + r * Math.sin(a)).toFixed(1)}%`;
+  }).join(",")})`;
+
+const LOOKS = {
+  // Spartacus: Montserrat Black, klar & modern, Regenbogen-Linie, weiße Pille mit Regenbogenrand
+  spartacus: ({ l1, l2, sub, price, incl }) => `
+<style>.t{position:absolute;left:56px;right:56px;top:64px}
+.t h1{font-family:Montserrat;font-weight:900;font-size:84px;line-height:1.02;letter-spacing:-.02em;color:#fff;-webkit-text-stroke:12px #14213d;paint-order:stroke fill}
+.t .rbl{width:220px;height:12px;border-radius:6px;background:${RAINBOW_CSS};margin:22px 0 18px}
+.t .sub{display:inline-block;background:#14213d;color:#fff;font-weight:800;font-size:34px;padding:10px 22px;border-radius:10px}
+.pr{position:absolute;left:50%;bottom:72px;transform:translateX(-50%);padding:5px;border-radius:80px;background:${RAINBOW_CSS}}
+.pr div{background:#fff;color:#14213d;border-radius:80px;padding:14px 42px;white-space:nowrap;font-weight:700;font-size:32px}
+.pr b{font-weight:900;font-size:64px;margin:0 8px}</style>
+<div class="t"><h1>${l1}<br>${l2}</h1><div class="rbl"></div><div class="sub">${sub}</div></div>
+<div class="pr"><div>ab<b>${price}</b>· inkl. ${incl}</div></div>`,
+
+  // Schlager: Fredoka rund & fröhlich, weiß mit Navy-Kontur, Pink-Akzent, Preis als pinker Kreis-Sticker
+  schlager: ({ l1, l2, sub, price, incl, size = 116 }) => `
+<style>.t{position:absolute;left:40px;right:40px;top:60px;text-align:center}
+.o{font-family:Fredoka;font-weight:700;color:#fff;-webkit-text-stroke:16px #1b1640;paint-order:stroke fill;line-height:1.02}
+.t .a{font-size:${size}px}.t .b{font-size:${size}px;color:#ff5fa2}.t .sub{font-size:46px;-webkit-text-stroke-width:10px;margin-top:14px}
+.st{position:absolute;right:56px;bottom:64px;width:300px;height:300px;border-radius:50%;background:#ff5fa2;border:10px solid #fff;color:#fff;transform:rotate(-8deg);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Fredoka;font-weight:700;text-align:center;line-height:1}
+.st small{font-size:38px}.st b{font-size:78px;margin:4px 0}.st i{font-style:normal;font-family:Montserrat;font-size:24px;font-weight:700}</style>
+<div class="t"><div class="o a">${l1}</div><div class="o b">${l2}</div><div class="o sub">${sub}</div></div>
+<div class="st"><small>ab</small><b>${price}</b><i>inkl. ${incl}</i></div>`,
+
+  // Karl May: Western – Alfa Slab auf Leder-Band oben, Rost-Akzent, Preis als gezackter Stern
+  karlmay: ({ l1, l2, sub, price, incl }) => `
+<style>.band{position:absolute;left:0;right:0;top:0;background:#2b1a12;color:#f6ead2;text-align:center;padding:52px 50px 46px;border-bottom:8px solid #c8532a}
+.band .k{font-weight:800;font-size:28px;letter-spacing:.22em;color:#f2b632}
+.band h1{font-family:'Alfa Slab One';font-weight:400;font-size:94px;line-height:1.05;margin-top:10px}
+.band h1 span{color:#f2b632}
+.band .sub{font-family:Roboto;font-weight:700;font-size:36px;margin-top:14px;color:#fff}
+.star{position:absolute;right:50px;bottom:56px;width:300px;height:300px;background:#c8532a;clip-path:${rough()};transform:rotate(10deg);color:#fff;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1}
+.star small{font-family:Roboto;font-weight:700;font-size:30px}.star b{font-family:'Alfa Slab One';font-weight:400;font-size:80px;margin:4px 0}
+.star i{font-style:normal;font-family:Roboto;font-weight:700;font-size:24px;max-width:190px;line-height:1.15}</style>
+<div class="band"><div class="k">★ KARL-MAY-SPIELE BAD SEGEBERG 2027 ★</div><h1>${l1}<br><span>${l2}</span></h1><div class="sub">${sub}</div></div>
+<div class="star"><small>nur</small><b>${price}</b><i>p. P. inkl. ${incl}</i></div>`,
+
+  // Danzig: elegant – DM Serif Display, Nachtblau & Champagner, Preis als goldenes Siegel mit Ring
+  danzig: ({ l1, l2, sub, price, incl }) => `
+<style>.top{position:absolute;left:0;right:0;top:0;background:#17121f;color:#fbf3e6;text-align:center;padding:54px 50px 44px}
+.top .k{font-weight:700;font-size:28px;letter-spacing:.3em;color:#e8c98a}
+.top h1{font-family:'DM Serif Display';font-weight:400;font-size:108px;line-height:.98;margin-top:14px}
+.top h1 span{color:#e8c98a}
+.top .sub{font-weight:600;font-size:32px;margin-top:16px;opacity:.9}
+.seal{position:absolute;left:50%;bottom:70px;transform:translateX(-50%);width:300px;height:300px;border-radius:50%;background:#e8c98a;color:#17121f;
+  box-shadow:0 0 0 8px #17121f,0 0 0 11px #e8c98a;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1}
+.seal small{font-weight:700;font-size:28px}.seal b{font-family:'DM Serif Display';font-weight:400;font-size:96px;margin:2px 0}.seal i{font-style:normal;font-weight:700;font-size:22px}</style>
+<div class="top"><div class="k">✦ SILVESTER 2026/27 ✦</div><h1>${l1}<br><span>${l2}</span></h1><div class="sub">${sub}</div></div>
+<div class="seal"><small>ab</small><b>${price}</b><i>p. P. inkl. ${incl}</i></div>`,
 };
+
+const ad = ({ name, style, photo, pos, ...t }) => ({
+  name,
+  html: page(`.ph{position:absolute;inset:0;background:url(${img(photo)}) ${pos}/cover}`, `<div class="ph"></div>${LOOKS[style](t)}`),
+});
 
 const posts = [
   ad({ name: "ad-sp-1-sonnenuntergang", style: "spartacus", photo: "sunset-deck.jpg", pos: "55% 60%",
@@ -46,17 +89,17 @@ const posts = [
   ad({ name: "ad-sp-2-zu-zweit", style: "spartacus", photo: "px-zwei-maenner-sunset.jpg", pos: "56% 50%",
     l1: "Sonnenuntergang", l2: "zu zweit.", sub: "Spartacus Gay Cruise · Mallorca bis Marokko", price: "1.349 €", incl: "Vollpension" }),
   ad({ name: "ad-sl-1-stars-live", style: "schlager", photo: "web-sl-250.jpg", pos: "30% 35%",
-    l1: "Ihre Stars", l2: "ganz nah!", sub: "Schlager-Seereise 2027", size: 134, price: "1.299 €", incl: "Vollpension" }),
+    l1: "Ihre Stars", l2: "ganz nah!", sub: "Schlager-Seereise 2027", size: 128, price: "1.299 €", incl: "Vollpension" }),
   ad({ name: "ad-sl-2-montenegro", style: "schlager", photo: "web-sl-3.jpg", pos: "55% 60%",
     l1: "Schlager", l2: "& Mittelmeer!", sub: "Italien · Montenegro · Griechenland", price: "1.299 €", incl: "Vollpension" }),
   ad({ name: "ad-km-1-winnetou", style: "karlmay", photo: "web-km-einritt.jpg", pos: "50% 100%",
-    l1: "Winnetou", l2: "live erleben!", sub: "Karl-May-Spiele Bad Segeberg 2027", price: "399 €", incl: "Bus, Hotel & Ticket" }),
+    l1: "Winnetou", l2: "live erleben!", sub: "Karl-May-Spiele Bad Segeberg 2027", price: "399 €", incl: "Bus, Hotel &amp; Ticket" }),
   ad({ name: "ad-km-2-feuerwerk", style: "karlmay", photo: "web-karlmay-feuerwerk.jpg", pos: "50% 40%",
-    l1: "Westernnacht", l2: "mit Feuerwerk!", sub: "Karl-May-Spiele · 18.–20.07.2027", price: "399 €", incl: "Bus, Hotel & Ticket" }),
+    l1: "Westernnacht", l2: "mit Feuerwerk!", sub: "Karl-May-Spiele · 18.–20.07.2027", price: "399 €", incl: "Bus, Hotel &amp; Ticket" }),
   ad({ name: "ad-dz-1-anstossen", style: "danzig", photo: "px-anstossen.jpg", pos: "50% 40%",
-    l1: "Anstoßen", l2: "in Danzig!", accent: "#ffffff", sub: "Silvester 30.12.–02.01. · Heiko & Andy", price: "789 €", incl: "Silvestergala" }),
+    l1: "Anstoßen", l2: "in Danzig", sub: "30.12.–02.01. · Galadinner mit Heiko & Andy", price: "789 €", incl: "Silvestergala" }),
   ad({ name: "ad-dz-2-ostsee", style: "danzig", photo: "web-danzig-feuerwerk.jpg", pos: "50% 50%",
-    l1: "Silvester", l2: "an der Ostsee!", sub: "Danzig · Galadinner · Open Bar", price: "789 €", incl: "Silvestergala" }),
+    l1: "Silvester", l2: "an der Ostsee", sub: "Danzig · Galadinner · Open Bar", price: "789 €", incl: "Silvestergala" }),
 ];
 
 await render(posts, join(dir, "export"));
