@@ -1,5 +1,5 @@
-# Anzeigen mit Preis – je 2 pro Kampagne (Stand 30.11.2026)
-Bilder: `ads/export/ad-*.png` (4:5) · Skript: `ads/render-preis.mjs`
+# Meta-Ads-Creatives mit Preis – je 2 pro Kampagne (Stand 30.11.2026)
+Bilder: `ads/export/ad-*.png` (4:5, Feed + für Stories-Platzierung zentrierter Inhalt) · Button-Empfehlung im Werbeanzeigenmanager: „Nachricht senden“ (WhatsApp/Messenger) oder „Mehr dazu“ → Landingpage · Skript: `ads/render-preis.mjs`
 Alle Preise und Daten am 30.11.2026 mit den Landingpages abgeglichen.
 
 ## Spartacus Gay Cruise 2027 (du)

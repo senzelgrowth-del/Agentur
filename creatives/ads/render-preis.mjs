@@ -1,4 +1,4 @@
-// Anzeigen mit Preis (4:5, 1080x1350) – je 2 pro aktiver Kampagne.
+// Meta-Ads-Creatives mit Preis und Handlungsaufruf (4:5, 1080x1350) – je 2 pro aktiver Kampagne.
 // Preise laut Landingpages (Stand 30.11.2026): Spartacus ab 1.349 € (Innenkabine Kat. 2, regulär),
 // Schlager ab 1.299 € (Innenkabine I1, Regular), Karl May 399 €, Danzig ab 789 € (DZ).
 // Regeln: creatives/brand/LEARNINGS.md · Aufruf: node creatives/ads/render-preis.mjs
@@ -32,6 +32,10 @@ const rough = (n = 30) =>
   }).join(",")})`;
 const spark = (css, col, size = 52) => `<span style="position:absolute;${css};color:${col};font-size:${size}px;line-height:1">★</span>`;
 
+// Handlungsaufruf im Bild (passend zum Meta-Button „Nachricht senden“ / „Mehr dazu“)
+const cta = (css, bg, fg, font = "Montserrat") =>
+  `<div style="position:absolute;${css};background:${bg};color:${fg};font-family:${font};font-weight:800;font-size:36px;padding:20px 40px;border-radius:60px;white-space:nowrap">Jetzt anfragen →</div>`;
+
 const posts = [];
 const add = (name, css, body) => posts.push({ name, html: page(css, body) });
 
@@ -48,7 +52,7 @@ add(
   `<div class="ph"></div>${rainbowRule("position:absolute;left:0;right:0;top:760px;height:10px")}
 <div class="k">SPARTACUS GAY CRUISE 2027</div><div class="ab">8 Tage Mittelmeer ab</div><div class="p"><span class="rb">1.349 €</span></div>
 <div class="s">p. P. inkl. Vollpension, Shows &amp; Partys<br>15.–22.10.2027 · ab Palma de Mallorca</div>
-${logo("right:48px;top:48px")}`,
+${logo("right:48px;top:48px")}${cta("left:50%;top:660px;transform:translateX(-50%)", SP.ink, "#fff")}`,
 );
 
 // B · Route als Pfad über dem Partydeck, Preis als Regenbogen-Ring
@@ -68,7 +72,7 @@ add(
 .d{font-weight:700;font-size:34px;color:#c9d4ea;margin-top:20px}`,
   `<div class="ph"></div><div class="h"><div class="k">SPARTACUS GAY CRUISE 2027</div><h1>Mallorca.<br>Spanien.<br>Marokko.</h1></div>
 <div class="ring"><div>ab<b>1.349 €</b>p. P.</div></div>
-<div class="card"><div class="path">${stops.map((s, i) => `${i ? "<i>→</i>" : ""}${s}`).join("")}</div>
+${cta("left:48px;bottom:330px", "#fff", SP.ink)}<div class="card"><div class="path">${stops.map((s, i) => `${i ? "<i>→</i>" : ""}${s}`).join("")}</div>
 <div class="d">15.–22.10.2027 · Vasco da Gama · Vollpension inklusive</div></div>`,
 );
 
@@ -88,7 +92,7 @@ h1 span{color:${SL.accent}}
 .ticket .b{padding:26px 30px;border-left:5px dashed rgba(255,255,255,.7);font-weight:800;font-size:30px;line-height:1.35;display:flex;align-items:center}`,
   `<div class="ph"></div><div class="tx"><h1>7 Nächte<br><span>Schlager pur!</span></h1><div class="sub">Schlager-Seereise 2027</div></div>
 <div class="ticket"><div class="a"><small>ab</small><b>1.299 €</b></div><div class="b">p. P. inkl.<br>Vollpension &amp;<br>Trinkgeldern</div></div>
-${logo("right:56px;bottom:64px", 130)}`,
+${cta("left:60px;bottom:270px", "#fff", SL.ink, "Fredoka")}`,
 );
 
 // B · Was ist drin? Schiff + Leistungen + Preis
@@ -100,7 +104,7 @@ add(
 .k{position:absolute;left:72px;top:560px;font-family:Fredoka;font-weight:700;font-size:40px;color:${SL.accent}}
 h1{position:absolute;left:72px;right:72px;top:612px;font-family:Fredoka;font-weight:700;font-size:84px;line-height:1}
 ul{list-style:none;position:absolute;left:72px;right:72px;top:730px}
-li{display:flex;align-items:center;gap:22px;height:84px;font-weight:700;font-size:40px}
+li{display:flex;align-items:center;gap:22px;height:74px;font-weight:700;font-size:40px}
 li b{width:48px;height:48px;border-radius:50%;background:${SL.accent};color:#fff;font-size:30px;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
 .bar{position:absolute;left:0;right:0;bottom:0;height:190px;background:${SL.ink};color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 72px}
 .bar .d{font-weight:700;font-size:32px;line-height:1.35}
@@ -108,7 +112,7 @@ li b{width:48px;height:48px;border-radius:50%;background:${SL.accent};color:#fff
 .bar .p small{font-size:36px;color:#fff;margin-right:10px}`,
   `<div class="ph"></div><div class="k">Schlager-Seereise 2027</div><h1>Das ist alles drin:</h1>
 <ul>${incl.map((t) => `<li><b>✓</b>${t}</li>`).join("")}</ul>
-<div class="bar"><div class="d">02.–09.10. ab Triest<br>03.–10.10. ab Bari</div><div class="p"><small>ab</small>1.299 €</div></div>`,
+${cta("left:72px;bottom:226px", SL.accent, "#fff", "Fredoka")}<div class="bar"><div class="d">02.–09.10. ab Triest<br>03.–10.10. ab Bari</div><div class="p"><small>ab</small>1.299 €</div></div>`,
 );
 
 // ================= KARL MAY (Prospektstil auf Weiß) =================
@@ -125,7 +129,7 @@ li i{font-style:normal;color:${C.teal};font-size:44px}
 .back{position:absolute;right:-40px;top:470px;width:560px;height:520px;background:${C.sky};clip-path:${blob(26, 0.12)};transform:rotate(6deg)}
 .ph{position:absolute;right:-10px;top:500px;width:520px;height:470px;clip-path:${blob(24, 0.08)};background:url(${img("web-km-einritt.jpg")}) 55% 100%/cover}
 .bus{position:absolute;left:60px;top:870px;width:600px;transform:rotate(-2deg)}
-.f{position:absolute;left:72px;bottom:70px;font-family:Roboto;font-weight:700;font-size:38px}
+.f{position:absolute;left:72px;bottom:170px;font-family:Roboto;font-weight:700;font-size:38px}
 .f span{background:${C.mustard};padding:0 8px}`,
   `<div class="tag">KARL-MAY-SPIELE BAD SEGEBERG 2027</div>
 <div class="l">Alles drin für</div><div class="p">399 €</div>
@@ -133,7 +137,7 @@ li i{font-style:normal;color:${C.teal};font-size:44px}
 <div class="back"></div><div class="ph"></div>
 <img class="bus" src="${png("web-starshine-bus.png")}">
 ${spark("right:80px;top:150px;transform:rotate(14deg)", C.mustard, 70)}${spark("right:200px;top:300px;transform:rotate(-10deg)", C.rust, 44)}
-<div class="f">p. P. · <span>07.–09.07.</span> &amp; <span>18.–20.07.2027</span></div>`,
+<div class="f">p. P. · <span>07.–09.07.</span> &amp; <span>18.–20.07.2027</span></div>${cta("left:72px;bottom:56px", C.rust, "#fff")}`,
 );
 
 // B · Abend mit Feuerwerk (18.–20.07.)
@@ -144,12 +148,12 @@ add(
 .h1{position:absolute;left:62px;top:150px;font-family:'Alfa Slab One';font-size:106px;line-height:1;color:${C.teal};text-shadow:7px 6px 0 ${C.mustard};transform:rotate(-1.5deg)}
 .h2{position:absolute;left:70px;top:290px;font-family:'Alfa Slab One';font-size:60px;line-height:1}
 .wave{position:absolute;left:68px;top:366px}
-.back{position:absolute;left:80px;top:420px;width:900px;height:640px;background:${C.mustard};clip-path:${blob(30, 0.1)};transform:rotate(-4deg)}
-.ph{position:absolute;left:110px;top:440px;width:860px;height:590px;clip-path:${blob(28, 0.06)};background:url(${img("web-karlmay-feuerwerk.jpg")}) 50% 35%/cover}
-.price{position:absolute;right:46px;top:880px;width:270px;height:270px;background:${C.rust};clip-path:${rough()};transform:rotate(9deg);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.back{position:absolute;left:80px;top:410px;width:900px;height:560px;background:${C.mustard};clip-path:${blob(30, 0.1)};transform:rotate(-4deg)}
+.ph{position:absolute;left:110px;top:425px;width:860px;height:520px;clip-path:${blob(28, 0.06)};background:url(${img("web-karlmay-feuerwerk.jpg")}) 50% 35%/cover}
+.price{position:absolute;right:46px;top:760px;width:250px;height:250px;background:${C.rust};clip-path:${rough()};transform:rotate(9deg);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .price b{font-family:'Alfa Slab One';font-weight:400;font-size:74px;line-height:1}
 .price span{font-family:Roboto;font-weight:700;font-size:30px}
-.f{position:absolute;left:72px;bottom:64px}
+.f{position:absolute;left:72px;bottom:160px}
 .f h2{font-family:'Alfa Slab One';font-weight:400;font-size:52px;line-height:1}
 .f p{font-family:Roboto;font-weight:700;font-size:36px;margin-top:12px;line-height:1.3}
 .f p span{background:${C.sky};padding:0 8px}`,
@@ -159,24 +163,24 @@ add(
 <div class="back"></div><div class="ph"></div>
 ${spark("right:70px;top:300px;transform:rotate(-12deg)", C.rust, 56)}${spark("left:56px;top:470px;transform:rotate(16deg)", C.teal, 50)}
 <div class="price"><span>nur</span><b>399 €</b><span>p. P.</span></div>
-<div class="f"><h2>Reise vom 18.–20.07.2027</h2><p>Vorstellung <span>19.07. · 20 Uhr</span><br>Bus ab Erfurt · 2 Nächte mit HP · Ticket</p></div>`,
+${cta("left:72px;bottom:56px", C.teal, "#fff")}<div class="f"><h2>Reise vom 18.–20.07.2027</h2><p>Vorstellung <span>19.07. · 20 Uhr</span><br>Bus ab Erfurt · 2 Nächte mit HP · Ticket</p></div>`,
 );
 
 // ================= DANZIG SILVESTER =================
 // A · Anstoßen + großer Goldpreis
 add(
   "ad-dz-1-anstossen-789",
-  `.ph{position:absolute;left:0;right:0;top:0;height:780px;background:url(${img("px-anstossen.jpg")}) 50% 35%/cover}
+  `.ph{position:absolute;left:0;right:0;top:0;height:700px;background:url(${img("px-anstossen.jpg")}) 50% 35%/cover}
 body{background:${DZ.ink};color:${DZ.paper}}
-.tx{position:absolute;left:72px;right:72px;top:820px}
+.tx{position:absolute;left:72px;right:72px;top:740px}
 .k{font-weight:800;font-size:30px;letter-spacing:.14em;color:${DZ.accent}}
-h1{font-family:'DM Serif Display';font-weight:400;font-size:100px;line-height:1;margin-top:12px}
+h1{font-family:'DM Serif Display';font-weight:400;font-size:96px;line-height:1;margin-top:12px}
 .row{display:flex;align-items:flex-end;justify-content:space-between;margin-top:34px}
 .row .s{font-weight:700;font-size:34px;line-height:1.4}
 .row .p{font-family:'DM Serif Display';font-size:130px;line-height:.9;color:${DZ.accent};text-align:right}
 .row .p small{display:block;font-family:Montserrat;font-weight:700;font-size:30px;color:${DZ.paper}}`,
   `<div class="ph"></div><div class="tx"><div class="k">SILVESTER IN DANZIG · 30.12.–02.01.</div><h1>Ins neue Jahr<br>mit Galadinner.</h1>
-<div class="row"><div class="s">Open Bar · Heiko &amp; Andy<br>3 Nächte 4-Sterne-Hotel</div><div class="p"><small>ab</small>789 €</div></div></div>`,
+<div class="row"><div class="s">Open Bar · Heiko &amp; Andy<br>3 Nächte 4-Sterne-Hotel</div><div class="p"><small>ab</small>789 €</div></div></div>${cta("left:72px;bottom:56px", DZ.accent, DZ.ink)}`,
 );
 
 // B · Danzig bei Nacht, Preis als Goldsiegel
@@ -187,11 +191,11 @@ add(
 .top h1{font-family:'DM Serif Display';font-weight:400;font-size:116px;line-height:1}
 .top h1 span{color:${DZ.accent}}
 .top p{font-weight:700;font-size:36px;margin-top:18px}
-.seal{position:absolute;left:50%;bottom:90px;transform:translateX(-50%);width:330px;height:330px;border-radius:50%;background:${DZ.accent};color:${DZ.ink};display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 0 0 10px ${DZ.ink},0 0 0 14px ${DZ.accent}}
+.seal{position:absolute;left:50%;bottom:190px;transform:translateX(-50%);width:330px;height:330px;border-radius:50%;background:${DZ.accent};color:${DZ.ink};display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 0 0 10px ${DZ.ink},0 0 0 14px ${DZ.accent}}
 .seal small{font-weight:700;font-size:30px}
 .seal b{font-family:'DM Serif Display';font-weight:400;font-size:110px;line-height:1}`,
   `<div class="ph"></div><div class="top"><h1>Silvester<br><span>in Danzig</span></h1><p>Galadinner · Open Bar · Heiko &amp; Andy</p></div>
-<div class="seal"><small>4 Tage ab</small><b>789 €</b><small>p. P. im DZ</small></div>`,
+<div class="seal"><small>4 Tage ab</small><b>789 €</b><small>p. P. im DZ</small></div>${cta("left:50%;bottom:56px;transform:translateX(-50%)", "#fff", DZ.ink)}`,
 );
 
 await render(posts, join(dir, "export"));
