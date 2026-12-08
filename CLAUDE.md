@@ -9,3 +9,7 @@
 
 Verweisen Skills auf `tools/...`, liegt die Datei unter `.claude/skill-tools/social/...` (Social-Media-Skills) bzw. `.claude/skill-tools/marketing/...` (Marketing-Skills).
 Updates: Die Skills sind Kopien. Für neue Versionen die Forks mit dem Original synchronisieren und die Ordner neu kopieren.
+
+## Kundenordner
+
+Kundenarbeit liegt unter `kunden/<kunde>/` (aktuell `yourmindzhealth/` und `starshine-emotions/`). Bei Aufgaben für einen Kunden zuerst dessen `CLAUDE.md` lesen und Ergebnisse dort im passenden Unterordner speichern. Siehe `kunden/README.md`.
