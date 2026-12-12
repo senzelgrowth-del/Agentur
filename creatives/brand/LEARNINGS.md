@@ -31,6 +31,11 @@ Verbindlich für alle künftigen Creatives und Posts. Ergänzt `STYLEGUIDE.md`. 
   - Danzig: Nachtblau mit DM Serif und Champagner, Preis als goldenes Siegel
 - Referenz: `ads/render-preis.mjs`.
 
+## 2c. Titel-Regel
+- Jeder Titel braucht eine klare inhaltliche Aussage, also was man bekommt oder erlebt („8 Tage Sonne, Drinks & Partys.“, „Anstoßen auf eine Woche Mittelmeer.“).
+- Keine reinen Floskeln wie „Ankommen. Abschalten.“ oder „Cocktails mit Meerblick.“.
+- Design und Fotos sollen offen, freundlich und emotional sein, bevorzugt mit Menschen.
+
 ## 3. Was der Kunde abgelehnt hat
 - dünne, filigrane oder kursive Schriften (Instrument Serif u. ä.), Schwungschriften für Karl May
 - zu billig oder KI-artig: zu viele Elemente, Pillen-Buttons überall, Emojis im Bild, Sprechblasen
