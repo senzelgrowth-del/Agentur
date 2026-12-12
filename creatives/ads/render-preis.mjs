@@ -29,14 +29,15 @@ const rough = (n = 28) =>
 const LOOKS = {
   // Spartacus: zurückhaltend & hochwertig – Montserrat, weiß mit weichem Schatten (wie die Bestands-Ads),
   // feine Regenbogen-Haarlinie, kleiner Preis-Block. Keine Boxen/Etiketten.
-  spartacus: ({ l1, l2, sub, price, incl }) => `
+  spartacus: ({ l1, l2, sub, price, incl, outline }) => `
 <style>.t{position:absolute;left:72px;right:72px;top:80px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.55),0 2px 20px rgba(0,0,0,.5)}
 .t .k{font-weight:700;font-size:30px;letter-spacing:.28em}
 .t .hl{width:120px;height:5px;border-radius:3px;background:${RAINBOW_CSS};margin:20px 0 24px}
 .t h1{font-weight:800;font-size:92px;line-height:1.02;letter-spacing:-.02em}
 .t .sub{font-weight:700;font-size:34px;margin-top:20px}
 .pr{position:absolute;left:72px;bottom:80px;background:rgba(255,255,255,.94);color:#14213d;border-radius:18px;padding:20px 30px;display:flex;align-items:baseline;gap:12px;white-space:nowrap}
-.pr small{font-weight:600;font-size:28px}.pr b{font-weight:800;font-size:52px;letter-spacing:-.01em}</style>
+.pr small{font-weight:600;font-size:28px}.pr b{font-weight:800;font-size:52px;letter-spacing:-.01em}
+${outline ? `.t h1,.t .sub,.t .k{-webkit-text-stroke:${outline}px #14213d;paint-order:stroke fill;text-shadow:none}.t .sub,.t .k{-webkit-text-stroke-width:8px}` : ""}</style>
 <div class="t"><div class="k">SPARTACUS GAY CRUISE 2027</div><div class="hl"></div><h1>${l1}<br>${l2}</h1><div class="sub">${sub}</div></div>
 <div class="pr"><small>ab</small><b>${price}</b><small>p. P. · inkl. ${incl}</small></div>`,
 
@@ -88,6 +89,10 @@ const ad = ({ name, style, photo, pos, ...t }) => ({
 const posts = [
   ad({ name: "ad-sp-1-sommer-im-oktober", style: "spartacus", photo: "web-spartacus-oasis-pool.jpg", pos: "40% 62%",
     l1: "Dein Sommer", l2: "im Oktober.", sub: "15.–22.10.2027 · Mallorca · Spanien · Marokko", price: "1.349 €", incl: "Vollpension" }),
+  ad({ name: "ad-sp-3-ankommen", style: "spartacus", photo: "web-sp-lido-bar.jpg", pos: "50% 70%",
+    l1: "Ankommen.", l2: "Abschalten.", sub: "Eine Woche Mittelmeer · 15.–22.10.2027", outline: 14, price: "1.349 €", incl: "Vollpension" }),
+  ad({ name: "ad-sp-4-meerblick", style: "spartacus", photo: "web-sp-dome-lounge.jpg", pos: "50% 75%",
+    l1: "Cocktails", l2: "mit Meerblick.", sub: "Dome Lounge der Vasco da Gama", outline: 14, price: "1.349 €", incl: "Vollpension" }),
   ad({ name: "ad-sp-2-zu-zweit", style: "spartacus", photo: "px-zwei-maenner-sunset.jpg", pos: "56% 50%",
     l1: "Sonnenuntergang", l2: "zu zweit.", sub: "Eine Woche Mittelmeer · 15.–22.10.2027", price: "1.349 €", incl: "Vollpension" }),
   ad({ name: "ad-sl-1-stars-live", style: "schlager", photo: "web-sl-250.jpg", pos: "30% 35%",
