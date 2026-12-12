@@ -127,10 +127,10 @@ posts.push({
 // Spartacus – offene, freundliche Varianten (heller Grund, abgerundete Fotos, Regenbogen sparsam)
 const SPN = "#14213d";
 posts.push({
-  name: "ad-sp-3-anstossen-mittelmeer",
+  name: "ad-sp-3-mallorca-marokko",
   html: page(
     `body{background:#fff8ef;color:${SPN}}
-.ph{position:absolute;left:40px;right:40px;top:40px;height:860px;border-radius:40px;background:url(${img("px-sp-anstossen-sunset.jpg")}) 50% 60%/cover}
+.ph{position:absolute;left:40px;right:40px;top:40px;height:860px;border-radius:40px;background:url(${img("web-spartacus-schiff-insel.jpg")}) 50% 55%/cover}
 .k{position:absolute;left:84px;top:84px;background:#fff;border-radius:40px;padding:12px 26px;font-weight:800;font-size:28px;letter-spacing:.06em}
 .k span{background:${RAINBOW_CSS};-webkit-background-clip:text;color:transparent}
 .tx{position:absolute;left:72px;right:72px;top:950px}
@@ -141,24 +141,24 @@ h1{font-weight:900;font-size:72px;line-height:1.05;letter-spacing:-.02em}
 .p div{background:#fff;border-radius:26px;padding:14px 26px;text-align:center;line-height:1}
 .p small{display:block;font-weight:700;font-size:24px}.p b{display:block;font-weight:900;font-size:56px;margin-top:4px}`,
     `<div class="ph"></div><div class="k">SPARTACUS <span>GAY CRUISE</span> 2027</div>
-<div class="tx"><h1>Anstoßen auf eine<br>Woche Mittelmeer.</h1>
-<div class="row"><div class="sub">Mallorca · Spanien · Marokko<br>15.–22.10.2027 · inkl. Vollpension</div><div class="p"><div><small>ab</small><b>1.349 €</b></div></div></div></div>`,
+<div class="tx"><h1>In 8 Tagen von<br>Mallorca nach Marokko.</h1>
+<div class="row"><div class="sub">Über Barcelona, Valencia & Marbella<br>15.–22.10.2027 · Vasco da Gama</div><div class="p"><div><small>ab</small><b>1.349 €</b></div></div></div></div>`,
   ),
 });
 posts.push({
-  name: "ad-sp-4-sonne-drinks-partys",
+  name: "ad-sp-4-alles-inklusive",
   html: page(
-    `.ph{position:absolute;inset:0;background:url(${img("px-sp-cocktails.jpg")}) 35% 50%/cover}
+    `.ph{position:absolute;inset:0;background:url(${img("web-sp-lido-pool.jpg")}) 50% 55%/cover}
 .card{position:absolute;left:48px;right:48px;bottom:48px;background:#fff;border-radius:40px;padding:44px 48px 46px;color:${SPN}}
 .bar{width:140px;height:10px;border-radius:5px;background:${RAINBOW_CSS}}
 .k{font-weight:800;font-size:28px;letter-spacing:.14em;margin-top:22px;color:#6b7690}
-h1{font-weight:900;font-size:76px;line-height:1.04;letter-spacing:-.02em;margin-top:12px}
+h1{font-weight:900;font-size:70px;line-height:1.04;letter-spacing:-.02em;margin-top:12px}
 .row{display:flex;justify-content:space-between;align-items:flex-end;margin-top:24px}
 .sub{font-weight:600;font-size:32px;color:#4a5568;line-height:1.35}
 .p{text-align:right;line-height:1}.p small{font-weight:700;font-size:26px}.p b{font-weight:900;font-size:66px;margin-left:8px}`,
     `<div class="ph"></div><div class="card"><div class="bar"></div><div class="k">SPARTACUS GAY CRUISE 2027</div>
-<h1>8 Tage Sonne,<br>Drinks &amp; Partys.</h1>
-<div class="row"><div class="sub">15.–22.10.2027<br>ab Palma de Mallorca</div><div class="p"><small>ab</small><b>1.349 €</b></div></div></div>`,
+<h1>Pool, Shows &amp; Vollpension<br>inklusive.</h1>
+<div class="row"><div class="sub">15.–22.10.2027<br>Deutschsprachiger Service</div><div class="p"><small>ab</small><b>1.349 €</b></div></div></div>`,
   ),
 });
 

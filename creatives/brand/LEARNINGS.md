@@ -34,7 +34,7 @@ Verbindlich für alle künftigen Creatives und Posts. Ergänzt `STYLEGUIDE.md`. 
 ## 2c. Titel-Regel
 - Jeder Titel braucht eine klare inhaltliche Aussage, also was man bekommt oder erlebt („8 Tage Sonne, Drinks & Partys.“, „Anstoßen auf eine Woche Mittelmeer.“).
 - Keine reinen Floskeln wie „Ankommen. Abschalten.“ oder „Cocktails mit Meerblick.“.
-- Design und Fotos sollen offen, freundlich und emotional sein, bevorzugt mit Menschen.
+- Design offen und freundlich, aber **seriös**: für Ads bevorzugt **offizielle Fotos** von den Landingpages (Nutzungsrecht vorhanden), keine generischen Stockfotos.
 
 ## 3. Was der Kunde abgelehnt hat
 - dünne, filigrane oder kursive Schriften (Instrument Serif u. ä.), Schwungschriften für Karl May

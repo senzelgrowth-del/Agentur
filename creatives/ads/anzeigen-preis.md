@@ -16,12 +16,11 @@ Die Preise sind mit den Landingpages abgeglichen.
 **Sonnenuntergang zu zweit.**
 > Sonnenuntergang zu zweit – an Deck, mitten im Mittelmeer. 🌅🌈 Die Spartacus Gay Cruise 2027 führt dich vom 15. bis 22.10. von Mallorca über Spanien bis nach Marokko. Ab 1.349 € p. P. inkl. Vollpension.
 
-**Anstoßen auf eine Woche Mittelmeer.**
-> Anstoßen auf eine Woche Mittelmeer – mit Menschen, bei denen du einfach du sein kannst. 🥂🌅 Spartacus Gay Cruise 2027: Mallorca, Barcelona, Valencia, Alicante, Marbella und Tanger, 15.–22.10., ab 1.349 € p. P. inkl. Vollpension.
+**In 8 Tagen von Mallorca nach Marokko.**
+> In 8 Tagen von Mallorca nach Marokko – über Barcelona, Valencia, Alicante und Marbella bis nach Tanger. 🚢🌈 Spartacus Gay Cruise 2027 auf der Vasco da Gama, 15.–22.10., ab 1.349 € p. P. inkl. Vollpension.
 
-**8 Tage Sonne, Drinks & Partys.**
-> 8 Tage Sonne, Drinks & Partys – Pool-Tage, Tea Dances, Drag-Shows und DJ-Nächte. 🍹🌈 Spartacus Gay Cruise 2027 ab Palma de Mallorca, 15.–22.10., ab 1.349 € p. P. inkl. Vollpension.
-> Fotos: Pexels (lizenzfrei).
+**Pool, Shows & Vollpension inklusive.**
+> Pool, Sauna, Shows, DJ-Nächte und Vollpension – bei der Spartacus Gay Cruise 2027 ist alles schon im Preis. 🌈 Dazu deutschsprachiger Service an Bord. 15.–22.10.2027 ab Palma de Mallorca, ab 1.349 € p. P.
 
 ## Schlager-Seereise 2027 (Sie) · ab 1.299 €
 **Ihre Stars ganz nah!**
