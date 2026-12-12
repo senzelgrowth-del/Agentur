@@ -100,7 +100,7 @@ const posts = [
   ad({ name: "ad-km-2-feuerwerk", style: "karlmay", photo: "web-karlmay-feuerwerk.jpg", pos: "50% 40%",
     l1: "Westernnacht", l2: "mit Feuerwerk!", sub: "Karl-May-Spiele · 18.–20.07.2027", price: "399 €", incl: "Bus, Hotel &amp; Ticket" }),
   ad({ name: "ad-dz-1-anstossen", style: "danzig", photo: "px-anstossen.jpg", pos: "50% 40%",
-    l1: "Anstoßen", l2: "in Danzig", sub: "30.12.–02.01. · Galadinner mit Heiko & Andy", price: "789 €", incl: "Silvestergala" }),
+    l1: "Anstoßen", l2: "bei Danzig", sub: "30.12.–02.01. · Galadinner mit Heiko & Andy", price: "789 €", incl: "Silvestergala" }),
   ad({ name: "ad-dz-2-ostsee", style: "danzig", photo: "web-danzig-feuerwerk.jpg", pos: "50% 50%",
     l1: "Silvester", l2: "an der Ostsee", sub: "Danzig · Galadinner · Open Bar", price: "789 €", incl: "Silvestergala" }),
 ];

@@ -36,9 +36,9 @@ Die Preise sind mit den Landingpages abgeglichen.
 **Westernnacht mit Feuerwerk!**
 > Westernnacht mit großem Feuerwerk! 🎆 Reise vom 18.–20.07.2027, Vorstellung am 19.07. um 20 Uhr. Bus ab Erfurt, Hotel mit HP und Ticket – alles für 399 € p. P.
 
-## Silvester in Danzig (Sie) · ab 789 €
-**Anstoßen in Danzig!**
-> Anstoßen in Danzig! 🥂 Silvester-Galadinner mit Open Bar und Schlagergala mit Heiko & Andy. 30.12.2026 – 02.01.2027, 3 Nächte im 4-Sterne-Hotel an der Ostsee, ab 789 € p. P.
+## Silvester bei Danzig (Sie, Hotel in Gdingen) · ab 789 €
+**Anstoßen bei Danzig!**
+> Anstoßen bei Danzig! 🥂 Silvester-Galadinner mit Open Bar und Schlagergala mit Heiko & Andy. 30.12.2026 – 02.01.2027, 3 Nächte im 4-Sterne-Hotel in Gdingen an der Ostsee, ab 789 € p. P.
 
 **Silvester an der Ostsee!**
 > Silvester an der Ostsee – Galadinner, Open Bar und Ausflüge nach Danzig, Gdynia, Sopot und zur Marienburg. ✨ 30.12.2026 – 02.01.2027, ab 789 € p. P. mit Haustür-Transfer (PLZ 01/02).
