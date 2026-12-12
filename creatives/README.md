@@ -103,7 +103,7 @@ Zentrale Ablage für Meta-Ads-Creatives, organische Posts und alle Reise-Infos d
 
 **Organische Posts**
 - Reichweiten-Formate funktionieren gut: Abstimmungen („Kommentiere 1/2“), „Markiere jemanden“, „5 Gründe“.
-- Jeder neue Post kommt mit Caption ins Kampagnen-Board: Feld `text` am Creative-Eintrag (Collection `creatives`). Das Board zeigt ihn als Aufklapper „Text für den Post“ mit Kopieren-Button. Bei Karussells steht der Text auf Karte 1. Ohne fertige Caption bleibt der Post auf „Entwurf“.
+- Jeder neue Post kommt mit Caption ins Kampagnen-Board: Feld `text` am Creative-Eintrag (Collection `creatives`). Das Board zeigt ihn als Aufklapper „Text für den Post“ mit Kopieren-Button. Der Text steht auf jedem Eintrag, bei Karussells auf jeder Karte. Caption kurz für Insta und Facebook wie im Content-Plan (Einstieg, 1 bis 2 Sätze, 3 Highlights mit Emoji, Ab-Preis, Frage oder Hinweis, Kontakt, 4 Hashtags, etwa 500 Zeichen). Ohne fertige Caption bleibt der Post auf „Entwurf“.
 - Bild immer ins Board hochladen, damit der Download-Button da ist (bei JPG zusätzlich `ext: "jpg"` setzen).
 
 ## Hinweise
