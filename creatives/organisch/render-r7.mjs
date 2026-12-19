@@ -1,0 +1,66 @@
+// Runde 7: 3 weitere Karl-May-Posts (4:5), Sie-Ansprache, ohne Preis im Bild (Regel Content-Plan).
+// Fakten nur laut Landingpage (19.12.2026): "Wo die Herzen wilder schlagen.", Busreise ab/bis Erfurt,
+// 2 Übernachtungen Good Morning Hotel Bad Oldesloe mit Halbpension (Frühstück + Abendessen), Eintritt inklusive,
+// Bus ohne eigene Anreiseplanung, weitere Zustiege entlang der Strecke möglich.
+// Aufruf: node creatives/organisch/render-r7.mjs [Ausgabeordner]  (Standard: export)
+import { readFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { page, render, imgFrom, THEMES } from "../brand/style/base.mjs";
+
+const dir = dirname(fileURLToPath(import.meta.url));
+const img = imgFrom(join(dir, "src"));
+const bus = `data:image/png;base64,${readFileSync(join(dir, "src", "web-starshine-bus.png")).toString("base64")}`;
+const { karlmay: KM } = THEMES;
+const RUST = "#c8532a", SENF = "#f2b632", TUERKIS = "#2a9d8f", HIMMEL = "#7cc4e8", LEDER = "#2b1a12";
+const posts = [];
+
+// 1 · Foto randlos, Leder-Panel unten mit dem Leitsatz der Landingpage
+posts.push({
+  name: "r7-km-1-wo-die-herzen",
+  html: page(
+    `.ph{position:absolute;left:0;right:0;top:0;height:980px;background:url(${img("web-km-reiter.jpg")}) 50% 66%/cover}
+.pn{position:absolute;left:0;right:0;top:980px;bottom:0;background:${LEDER};border-top:10px solid ${RUST};padding:46px 64px 0}
+.k{font-family:Roboto;font-weight:700;font-size:32px;letter-spacing:.16em;color:${SENF}}
+h1{font-family:'Alfa Slab One';font-weight:400;font-size:92px;line-height:1.06;color:#f6ead2;margin-top:16px}`,
+    `<div class="ph"></div><div class="pn"><div class="k">KARL-MAY-SPIELE BAD SEGEBERG 2027</div><h1>Wo die Herzen<br>wilder schlagen.</h1></div>`,
+  ),
+});
+
+// 2 · Prospekt-Stil auf Weiß: Das ist drin
+const items = ["Busreise ab/bis Erfurt", "2 Nächte in Bad Oldesloe", "Halbpension", "Eintritt zu den Karl-May-Spielen"];
+posts.push({
+  name: "r7-km-2-das-ist-drin",
+  html: page(
+    `body{background:#fffdf7;color:${LEDER}}
+.fl{position:absolute;right:-120px;top:170px;width:560px;height:430px;background:${SENF};border-radius:58% 42% 55% 45%/48% 58% 42% 52%;transform:rotate(14deg)}
+.k{position:absolute;left:72px;top:72px;font-family:Roboto;font-weight:700;font-size:32px;letter-spacing:.14em;color:${RUST}}
+h1{position:absolute;left:72px;top:126px;font-family:'Alfa Slab One';font-weight:400;font-size:118px;line-height:1.02}
+.bus{position:absolute;right:10px;top:290px;width:720px;height:282px;background:url(${bus}) 50% 50%/contain no-repeat;transform:rotate(-2deg)}
+ul{position:absolute;left:72px;right:60px;top:660px;list-style:none}
+li{display:flex;align-items:center;gap:30px;font-family:Roboto;font-weight:700;font-size:56px;line-height:1.15;margin-bottom:62px}
+li i{flex:0 0 88px;height:88px;border-radius:50%;background:${TUERKIS};position:relative;transform:rotate(-6deg)}
+li i:after{content:"";position:absolute;left:30px;top:14px;width:26px;height:46px;border:solid #fff;border-width:0 12px 12px 0;transform:rotate(42deg)}`,
+    `<div class="fl"></div><div class="k">KARL-MAY-SPIELE BAD SEGEBERG 2027</div><h1>Das ist<br>drin.</h1><div class="bus"></div>
+<ul>${items.map((t) => `<li><i></i><span>${t}</span></li>`).join("")}</ul>`,
+  ),
+});
+
+// 3 · Prospekt-Stil: Einsteigen, zurücklehnen
+posts.push({
+  name: "r7-km-3-einsteigen",
+  html: page(
+    `body{background:#fffdf7;color:${LEDER}}
+.fl{position:absolute;left:-140px;top:470px;width:960px;height:520px;background:${HIMMEL};border-radius:46% 54% 40% 60%/55% 45% 58% 42%;transform:rotate(-8deg)}
+.k{position:absolute;left:72px;top:72px;font-family:Roboto;font-weight:700;font-size:32px;letter-spacing:.14em;color:${RUST}}
+h1{position:absolute;left:72px;top:126px;font-family:'Alfa Slab One';font-weight:400;font-size:124px;line-height:1.02}
+h1 span{color:${RUST}}
+.bus{position:absolute;left:140px;top:500px;width:900px;height:353px;background:url(${bus}) 50% 50%/contain no-repeat;transform:rotate(-3deg)}
+.s1{position:absolute;left:72px;right:72px;top:1070px;font-family:Roboto;font-weight:700;font-size:54px;line-height:1.2}
+.s2{position:absolute;left:72px;right:72px;top:1225px;font-family:Roboto;font-weight:500;font-size:42px;line-height:1.25;color:#5b4637}`,
+    `<div class="fl"></div><div class="k">KARL-MAY-SPIELE BAD SEGEBERG 2027</div><h1>Einsteigen.<br><span>Zurücklehnen.</span></h1><div class="bus"></div>
+<div class="s1">Busreise ab Erfurt, ohne eigene Anreiseplanung</div><div class="s2">Weitere Zustiege entlang der Strecke möglich</div>`,
+  ),
+});
+
+await render(posts, process.argv[2] || join(dir, "export"));
