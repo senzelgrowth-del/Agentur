@@ -72,4 +72,34 @@ poster("post-km-5-winnetou", { bg: SUN, rot: -2.4, photo: img("reiter-buehne.jpg
 poster("post-km-6-feuerwerk", { bg: "linear-gradient(to bottom,#f2a24a 0%,#c2452f 36%,#7a1f48 68%,#2a0f2c 100%)", rot: 2, photo: kmimg("finale-feuerwerk.jpg"), pos: "50% 20%", title: "Feuerwerk", fs: 148, ty: 122, sub: "Großes Finale · 18. bis 20. Juli 2027" });
 poster("post-km-7-sommerabend", { bg: "linear-gradient(to bottom,#fbd070 0%,#ec9a3c 34%,#c4562a 68%,#5a2814 100%)", rot: -1.8, photo: kmimg("buehne-daemmerung.jpg"), pos: "78% 60%", title: "Sommerabend", fs: 116, ty: 132, sub: "7. bis 9. oder 18. bis 20. Juli 2027" });
 
+const CSS2 = `
+body{background:${SUN}}
+.rays{position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 50%,rgba(255,240,180,.20) 0deg 6deg,rgba(255,240,180,0) 6deg 16deg);-webkit-mask-image:radial-gradient(ellipse at 50% 50%,#000 0,rgba(0,0,0,.2) 62%,transparent 80%)}
+.glow{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,226,150,.75),rgba(255,226,150,0) 68%)}
+.busf{position:absolute;filter:drop-shadow(0 26px 22px rgba(30,8,0,.55)) brightness(1.08) contrast(1.05)}
+.panel{position:absolute;left:90px;right:90px;top:340px;background:rgba(43,20,10,.42);border:3px solid rgba(255,225,160,.55);border-radius:26px;box-shadow:0 20px 44px rgba(0,0,0,.35);padding:34px 44px;backdrop-filter:blur(3px)}
+.row{display:flex;align-items:center;gap:30px;height:128px;font-family:Roboto;font-weight:700;font-size:48px;color:${C.cream};text-shadow:0 2px 3px rgba(0,0,0,.55)}
+.row+.row{border-top:2px solid rgba(255,225,160,.25)}
+.chk{flex:none;width:68px;height:68px;border-radius:50%;background:${C.mustard};display:flex;align-items:center;justify-content:center;box-shadow:0 3px 8px rgba(0,0,0,.4)}`;
+const SUN_ = SUN;
+add("post-km-8-einsteigen", CSS2, `<div class="rays"></div>
+<div class="lab abs shadow" style="left:0;right:0;top:64px;text-align:center;color:${C.cream}">Karl-May-Spiele Bad Segeberg 2027</div>
+<div class="slab abs" style="left:0;right:0;top:118px;text-align:center;font-size:132px;line-height:1.08;color:${C.cream};text-shadow:7px 7px 0 #7a2e12,0 14px 30px rgba(0,0,0,.4)">Einsteigen.<br><span style="color:${C.mustard}">Zurücklehnen.</span></div>
+<div class="glow" style="left:90px;top:470px;width:900px;height:700px"></div>
+${specks(26, 60, 420, 1020, 1000)}
+<img class="busf" src="${bus}" style="left:100px;top:540px;width:980px">
+<div class="t abs shadow" style="left:0;right:0;top:1062px;text-align:center;font-size:50px;color:${C.cream}">Busreise ab Erfurt,<br>ohne eigene Anreiseplanung</div>
+<div class="t abs shadow" style="left:0;right:0;top:1218px;text-align:center;font-size:40px;font-weight:500;color:#ffe3b0">Weitere Zustiege an der Strecke möglich</div>
+${grain(.28)}`);
+const chk = `<svg width="40" height="40" viewBox="0 0 40 40"><path d="M8 21 L17 30 L33 11" fill="none" stroke="#2b1a12" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const row = (t) => `<div class="row"><div class="chk">${chk}</div><div>${t}</div></div>`;
+add("post-km-9-das-ist-drin", CSS2, `<div class="rays"></div>
+<div class="lab abs shadow" style="left:0;right:0;top:64px;text-align:center;color:${C.cream}">Karl-May-Spiele Bad Segeberg 2027</div>
+<div class="slab abs" style="left:0;right:0;top:122px;text-align:center;font-size:150px;color:${C.cream};text-shadow:8px 8px 0 #7a2e12,0 14px 30px rgba(0,0,0,.4)">Das ist drin.</div>
+<div class="panel">${row("Busreise ab/bis Erfurt")}${row("2 Nächte in Bad Oldesloe")}${row("Halbpension")}${row("Eintritt zu den Karl-May-Spielen")}</div>
+<div class="glow" style="left:140px;top:940px;width:800px;height:440px"></div>
+<img class="busf" src="${bus}" style="left:210px;top:990px;width:740px">
+${specks(18, 60, 1000, 1020, 1300)}
+${grain(.28)}`);
+
 await render(posts, out);
