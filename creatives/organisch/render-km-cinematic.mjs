@@ -130,8 +130,8 @@ ${mesa(1100, "#2e1236", [[0,960],[240,960],[260,920],[430,920],[450,990],[760,10
 <rect x="0" y="1090" width="1080" height="260" fill="#170a1c"/>
 ${cactus(1005, 1100, 170, "#0d0610")}
 </svg>
-<div class="lab abs shadow" style="left:0;right:0;top:64px;text-align:center;color:${C.cream}">Karl-May-Spiele Bad Segeberg 2027</div>
-<div class="slab abs" style="left:0;right:0;top:96px;text-align:center;font-size:150px;color:${C.cream};text-shadow:8px 8px 0 #7a2e12,0 0 40px rgba(255,190,90,.55)">Das ist drin.</div>
+<div class="lab abs shadow" style="left:0;right:0;top:52px;text-align:center;font-size:38px;color:${C.cream}">Karl-May-Spiele Bad Segeberg 2027</div>
+<div class="slab abs" style="left:0;right:0;top:132px;text-align:center;font-size:150px;color:${C.cream};text-shadow:8px 8px 0 #7a2e12,0 0 40px rgba(255,190,90,.55)">Das ist drin.</div>
 <div class="pole" style="left:96px;top:360px;width:44px;height:780px;border-radius:6px"></div>
 ${pl("Busreise ab/bis Erfurt", 60, 372, 900, -1.6)}
 ${pl("2 Nächte in Bad Oldesloe", 60, 562, 880, 1.2)}
