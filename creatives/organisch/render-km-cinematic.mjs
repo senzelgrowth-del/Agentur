@@ -10,6 +10,7 @@ const out = process.argv[2] || join(dir, "export");
 const img = imgFrom(join(dir, "src"));
 const kmimg = imgFrom(join(dir, "..", "karl-may-spiele-2027", "src"));
 const bus = `data:image/png;base64,${readFileSync(join(dir, "src", "web-starshine-bus.png")).toString("base64")}`;
+const busClean = `data:image/png;base64,${readFileSync(join(dir, "src", "web-starshine-bus-clean.png")).toString("base64")}`;
 const C = { rust: "#c8532a", mustard: "#f2b632", teal: "#2a9d8f", sky: "#7cc4e8", ink: "#2b1a12", paper: "#f3e4c4", cream: "#fff3d6" };
 
 let seed = 11;
@@ -83,62 +84,61 @@ const cactus = (x, y, h, c) => `<g fill="${c}"><rect x="${x - 11}" y="${y - h}" 
 const CSS2 = `
 .grainish{position:absolute;inset:0}
 .busf{position:absolute;filter:drop-shadow(0 0 26px rgba(255,160,60,.35)) drop-shadow(0 22px 18px rgba(20,6,0,.6)) brightness(1.1) contrast(1.06)}
-.plank{position:absolute;height:112px;display:flex;align-items:center;padding-left:46px;font-family:'Alfa Slab One';font-size:46px;color:#fff3d6;text-shadow:0 3px 3px rgba(0,0,0,.65);filter:drop-shadow(0 12px 12px rgba(0,0,0,.55))}
+.plank{position:absolute;height:104px;display:flex;align-items:center;padding-left:46px;font-family:'Alfa Slab One';font-size:46px;color:#fff3d6;text-shadow:0 3px 3px rgba(0,0,0,.65);filter:drop-shadow(0 12px 12px rgba(0,0,0,.55))}
 .plank i{position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(90deg,rgba(0,0,0,.0) 0 14px,rgba(0,0,0,.07) 14px 16px),linear-gradient(#a8693a,#7c4524 60%,#5f3219);border-top:3px solid #d49a62;border-bottom:3px solid #3b1d0e}
 .nail{position:absolute;width:13px;height:13px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ddd,#555);}
 .pole{position:absolute;background:linear-gradient(90deg,#4a2810,#774523 50%,#3b1d0e);filter:drop-shadow(0 10px 12px rgba(0,0,0,.5))}
 `;
 { // 8 · Einsteigen. Zurücklehnen. : Goldene Stunde, Bus fährt vor der Sonne durch die Wüste
-  const b = bw(110, 780, 1128);
-  add("post-km-8-einsteigen", CSS2 + `body{background:linear-gradient(to bottom,#ffe08e 0%,#f6a042 28%,#d9582c 52%,#8e2c28 70%)}
-.rays{position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 720px 640px,rgba(255,245,190,.22) 0deg 5deg,rgba(255,245,190,0) 5deg 14deg);-webkit-mask-image:radial-gradient(circle at 720px 640px,#000 0,rgba(0,0,0,.25) 55%,transparent 78%)}
-.sun{position:absolute;left:480px;top:400px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,#fffbe0 0,#ffe9a0 40%,#ffc860 68%,rgba(255,190,90,0) 71%);box-shadow:0 0 140px 60px rgba(255,200,100,.55)}
+  const b = bw(110, 780, 1058);
+  add("post-km-8-einsteigen", CSS2 + `body{background:linear-gradient(to bottom,#e8923c 0%,#d9672e 30%,#b8452a 52%,#7d2a26 72%,#2a1210 100%)}
+.rays{position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 720px 570px,rgba(255,245,190,.22) 0deg 5deg,rgba(255,245,190,0) 5deg 14deg);-webkit-mask-image:radial-gradient(circle at 720px 570px,#000 0,rgba(0,0,0,.25) 55%,transparent 78%)}
+.sun{position:absolute;left:480px;top:330px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,#fffbe0 0,#ffe9a0 40%,#ffc860 68%,rgba(255,190,90,0) 71%);box-shadow:0 0 140px 60px rgba(255,200,100,.55)}
 .dust2{position:absolute;border-radius:50%;filter:blur(22px);background:radial-gradient(ellipse,rgba(235,190,130,.95),rgba(235,190,130,.45) 50%,rgba(235,190,130,0) 74%)}`,
 `<div class="rays"></div><div class="sun"></div>
-<svg class="abs" style="left:0;top:0" width="1080" height="1350" viewBox="0 0 1080 1350">
+<svg class="abs" style="left:0;top:0" width="1080" height="1350" viewBox="0 0 1080 1350"><g transform="translate(0,-70)">
 ${mesa(900, "#b4492c", [[0,760],[120,760],[140,700],[300,700],[320,790],[520,800],[560,740],[700,740],[720,810],[900,790],[930,690],[1080,690]])}
 ${mesa(900, "#7d2b25", [[0,830],[200,830],[220,780],[420,780],[440,850],[640,860],[670,800],[860,800],[880,860],[1080,850]])}
 ${mesa(1010, "#3e1a17", [[0,930],[1080,930]])}
-<rect x="0" y="1010" width="1080" height="340" fill="#241010"/>
+<rect x="0" y="1010" width="1080" height="440" fill="#241010"/>
 <rect x="0" y="1128" width="1080" height="10" fill="#f2b632" opacity=".0"/>
 ${cactus(70, 1010, 190, "#1c0b0a")}${cactus(1010, 1010, 150, "#1c0b0a")}
-</svg>
+</g></svg>
 <div class="lab abs shadow" style="left:0;right:0;top:60px;text-align:center;color:${C.cream}">Karl-May-Spiele Bad Segeberg 2027</div>
-<div class="slab abs" style="left:0;right:0;top:112px;text-align:center;font-size:124px;line-height:1.06;color:${C.cream};text-shadow:7px 7px 0 #7a2e12,0 14px 30px rgba(0,0,0,.4)">Einsteigen.<br><span style="color:${C.mustard}">Zurücklehnen.</span></div>
-<div class="dust2" style="left:-120px;top:960px;width:560px;height:230px;opacity:.9"></div>
-<div class="dust2" style="left:-60px;top:900px;width:420px;height:210px;opacity:.7"></div>
-<div class="dust2" style="left:150px;top:1050px;width:380px;height:130px;opacity:.7"></div>
-<img class="busf" src="${bus}" style="left:${b.left}px;top:${b.top}px;width:${b.w}px">
-${specks(24, 30, 880, 1050, 1150)}
-<div class="t abs shadow" style="left:0;right:0;top:1196px;text-align:center;font-size:46px;color:${C.cream}">Busreise ab Erfurt, ohne eigene Anreiseplanung</div>
-<div class="t abs shadow" style="left:0;right:0;top:1262px;text-align:center;font-size:38px;font-weight:500;color:#ffd896">Weitere Zustiege an der Strecke möglich</div>
+<div class="slab abs" style="left:0;right:0;top:100px;text-align:center;font-size:124px;line-height:1.06;color:${C.cream};text-shadow:7px 7px 0 #6a240e,0 12px 28px rgba(0,0,0,.5)">Einsteigen.<br>Zurücklehnen.</div>
+<div class="dust2" style="left:-120px;top:890px;width:560px;height:230px;opacity:.9"></div>
+<div class="dust2" style="left:-60px;top:830px;width:420px;height:210px;opacity:.7"></div>
+<div class="dust2" style="left:150px;top:980px;width:380px;height:130px;opacity:.7"></div>
+<div class="abs" style="left:60px;top:${1058 - 22}px;width:800px;height:44px;border-radius:50%;background:radial-gradient(ellipse,rgba(10,2,0,.75),rgba(10,2,0,0) 70%)"></div>
+<img class="busf" src="${busClean}" style="left:${b.left}px;top:${b.top}px;width:${b.w}px">
+${specks(24, 30, 800, 1050, 1080)}
+<div class="t abs shadow" style="left:0;right:0;top:1128px;text-align:center;font-size:46px;color:${C.cream}">Busreise ab Erfurt, ohne eigene Anreiseplanung</div>
+<div class="t abs shadow" style="left:0;right:0;top:1194px;text-align:center;font-size:38px;font-weight:500;color:#ffd896">Weitere Zustiege an der Strecke möglich</div>
 ${grain(.3)}`);
 }
 { // 9 · Das ist drin. : Dämmerung, Wegweiser aus Holz, Bus mit Scheinwerferkegel
-  const b = bw(70, 700, 1196);
+  const b = bw(70, 690, 1150);
   const pl = (t, x, y, w, r) => `<div class="plank" style="left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg);clip-path:polygon(0 0,calc(100% - 56px) 0,100% 50%,calc(100% - 56px) 100%,0 100%)"><i></i>${t}</div>`;
   add("post-km-9-das-ist-drin", CSS2 + `body{background:linear-gradient(to bottom,#1b1240 0%,#4a2468 34%,#a8416a 58%,#f08a4a 76%)}
 .moon{position:absolute;left:850px;top:90px;width:120px;height:120px;border-radius:50%;box-shadow:inset -26px -6px 0 0 #fff0c8;filter:drop-shadow(0 0 22px rgba(255,235,180,.7))}
-.beam{position:absolute;left:${b.hx}px;top:${b.hy - 120}px;width:${1100 - b.hx}px;height:250px;background:linear-gradient(90deg,rgba(255,240,190,.75),rgba(255,235,170,.18) 70%,rgba(255,235,170,0));clip-path:polygon(0 46%,100% 0,100% 100%,0 54%);filter:blur(5px);mix-blend-mode:screen}
-.hl{position:absolute;left:${b.hx - 40}px;top:${b.hy - 40}px;width:80px;height:80px;border-radius:50%;background:radial-gradient(circle,#fff,rgba(255,240,190,.8) 35%,rgba(255,240,190,0) 70%)}`,
+.beam{position:absolute;left:${b.hx}px;top:${b.hy - 120}px;display:none;width:${1100 - b.hx}px;height:250px;background:linear-gradient(90deg,rgba(255,240,190,.75),rgba(255,235,170,.18) 70%,rgba(255,235,170,0));clip-path:polygon(0 46%,100% 0,100% 100%,0 54%);filter:blur(5px);mix-blend-mode:screen}
+.hl{display:none;position:absolute;left:${b.hx - 40}px;top:${b.hy - 40}px;width:80px;height:80px;border-radius:50%;background:radial-gradient(circle,#fff,rgba(255,240,190,.8) 35%,rgba(255,240,190,0) 70%)}`,
 `${specks(70, 20, 20, 1060, 520, 2)}
 <svg class="abs" style="left:0;top:0" width="1080" height="1350" viewBox="0 0 1080 1350">
-${mesa(1100, "#5a2250", [[0,880],[160,880],[190,830],[360,830],[380,900],[640,910],[670,850],[860,850],[880,920],[1080,900]])}
+${mesa(1090, "#5a2250", [[0,880],[160,880],[190,830],[360,830],[380,900],[640,910],[670,850],[860,850],[880,920],[1080,900]])}
 ${mesa(1100, "#2e1236", [[0,960],[240,960],[260,920],[430,920],[450,990],[760,1000],[790,940],[1080,940]])}
-<rect x="0" y="1120" width="1080" height="230" fill="#170a1c"/>
-${cactus(1005, 1130, 170, "#0d0610")}
+<rect x="0" y="1090" width="1080" height="260" fill="#170a1c"/>
+${cactus(1005, 1100, 170, "#0d0610")}
 </svg>
 <div class="lab abs shadow" style="left:0;right:0;top:64px;text-align:center;color:${C.cream}">Karl-May-Spiele Bad Segeberg 2027</div>
-<div class="slab abs" style="left:0;right:0;top:112px;text-align:center;font-size:150px;color:${C.cream};text-shadow:8px 8px 0 #7a2e12,0 0 40px rgba(255,190,90,.55)">Das ist drin.</div>
-<div class="pole" style="left:96px;top:300px;width:44px;height:860px;border-radius:6px"></div>
-${pl("Busreise ab/bis Erfurt", 60, 318, 900, -1.6)}
-${pl("2 Nächte in Bad Oldesloe", 60, 450, 880, 1.2)}
-${pl("Halbpension", 60, 582, 620, -1)}
-${pl("Eintritt zu den Karl-May-Spielen", 60, 714, 960, 1.4)}
-<div class="beam"></div>
-<img class="busf" src="${bus}" style="left:${b.left}px;top:${b.top}px;width:${b.w}px">
-<div class="hl"></div>
-<div class="dust2" style="left:-100px;top:1130px;width:420px;height:160px;opacity:.35"></div>
+<div class="slab abs" style="left:0;right:0;top:96px;text-align:center;font-size:150px;color:${C.cream};text-shadow:8px 8px 0 #7a2e12,0 0 40px rgba(255,190,90,.55)">Das ist drin.</div>
+<div class="pole" style="left:96px;top:290px;width:44px;height:800px;border-radius:6px"></div>
+${pl("Busreise ab/bis Erfurt", 60, 292, 900, -1.6)}
+${pl("2 Nächte in Bad Oldesloe", 60, 412, 880, 1.2)}
+${pl("Halbpension", 60, 532, 620, -1)}
+${pl("Eintritt zu den Karl-May-Spielen", 60, 652, 960, 1.4)}
+<div class="abs" style="left:40px;top:${1150 - 20}px;width:760px;height:40px;border-radius:50%;background:radial-gradient(ellipse,rgba(0,0,0,.8),rgba(0,0,0,0) 70%)"></div>
+<img class="busf" src="${busClean}" style="left:${b.left}px;top:${b.top}px;width:${b.w}px">
 ${grain(.34)}`);
 }
 
