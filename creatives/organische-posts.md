@@ -684,3 +684,56 @@ Fotos: Starshine-Reisebus und Arena von der Website, Frühstück von Pexels (#25
 > 📅 07.–09.07. oder 18.–20.07.2027 · 💶 399 € p. P.
 >
 > 📩 Schreiben Sie uns einfach eine Nachricht.
+
+## Karl May Runde 7 (19.12.2026)
+Bilder: `organisch/export/r7-km-*.png`, Skript `organisch/render-r7.mjs`. Gestaltet nach Vorschau und Freigabe des Kunden. Kurzformat ohne Hashtags, Fragen und Links, Preis nur „ab“ ohne „p. P.“.
+
+**1 · Der Held Ihrer Kindheit (`r7-km-1-held-der-kindheit.png`)**
+> Der Held Ihrer Kindheit, live am Kalkberg 🐎
+> ⠀
+> Alexander Klaws ist 2027 wieder als Winnetou in Bad Segeberg dabei. Erleben Sie die Karl-May-Spiele bei einer entspannten Busreise.
+> ⠀
+> 📅 7. bis 9. oder 18. bis 20. Juli 2027
+> 🏨 2 Nächte mit Halbpension
+> 🎟️ Eintritt inklusive
+> ⠀
+> Reise ab 399 €
+> ⠀
+> 👉 Alles zur Reise und Ihre unverbindliche Anfrage auf unserer Website
+> 📞 0361 30265984
+> ⠀
+> Foto © Robin Schart
+> ⠀
+> Starshine Emotions · Ihr Reisebüro in Erfurt ⭐
+
+**2 · Das ist drin (`r7-km-2-das-ist-drin.png`)**
+> Bei den Karl-May-Spielen ist alles drin 🎟️
+> ⠀
+> Busreise, Hotel, Halbpension und Eintritt, dazu zwei Termine im Juli zur Auswahl.
+> ⠀
+> 📅 7. bis 9. oder 18. bis 20. Juli 2027
+> 🚌 2 Übernachtungen in Bad Oldesloe
+> 🍽️ Halbpension inklusive
+> ⠀
+> Reise ab 399 €
+> ⠀
+> 👉 Jetzt auf unserer Website ansehen und unverbindlich anfragen
+> 📞 0361 30265984
+> ⠀
+> Starshine Emotions · Ihr Reisebüro in Erfurt ⭐
+
+**3 · Einsteigen. Zurücklehnen. (`r7-km-3-einsteigen.png`)**
+> Einsteigen und zurücklehnen 🚌
+> ⠀
+> Bei unserer Busreise zu den Karl-May-Spielen müssen Sie keine Anreise planen. Weitere Zustiege sind direkt an der Strecke möglich.
+> ⠀
+> 📅 7. bis 9. oder 18. bis 20. Juli 2027
+> 🏨 2 Nächte mit Halbpension
+> 🎟️ Eintritt inklusive
+> ⠀
+> Reise ab 399 €
+> ⠀
+> 👉 Termine und Ihre unverbindliche Anfrage auf unserer Website
+> 📞 0361 30265984
+> ⠀
+> Starshine Emotions · Ihr Reisebüro in Erfurt ⭐

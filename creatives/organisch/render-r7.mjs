@@ -12,7 +12,7 @@ const dir = dirname(fileURLToPath(import.meta.url));
 const img = imgFrom(join(dir, "src"));
 const bus = `data:image/png;base64,${readFileSync(join(dir, "src", "web-starshine-bus.png")).toString("base64")}`;
 const { karlmay: KM } = THEMES;
-const RUST = "#c8532a", SENF = "#f2b632", TUERKIS = "#2a9d8f", HIMMEL = "#7cc4e8", LEDER = "#2b1a12";
+const RUST = "#c8532a", SENF = "#f2b632", TUERKIS = "#2a9d8f", HIMMEL = "#f0a45d", LEDER = "#2b1a12";
 const posts = [];
 
 // 1 · Diagonal: Foto schräg angeschnitten, Rost-Fläche, Gefühl statt Info
