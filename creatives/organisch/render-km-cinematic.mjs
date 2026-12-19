@@ -104,8 +104,8 @@ ${mesa(1010, "#3e1a17", [[0,930],[1080,930]])}
 <rect x="0" y="1128" width="1080" height="10" fill="#f2b632" opacity=".0"/>
 ${cactus(70, 1010, 190, "#1c0b0a")}${cactus(1010, 1010, 150, "#1c0b0a")}
 </g></svg>
-<div class="lab abs shadow" style="left:0;right:0;top:60px;text-align:center;color:${C.cream}">Karl-May-Spiele Bad Segeberg 2027</div>
-<div class="slab abs" style="left:0;right:0;top:100px;text-align:center;font-size:124px;line-height:1.06;color:${C.cream};text-shadow:7px 7px 0 #6a240e,0 12px 28px rgba(0,0,0,.5)">Einsteigen.<br>Zurücklehnen.</div>
+<div class="lab abs shadow" style="left:0;right:0;top:52px;text-align:center;font-size:38px;color:${C.cream}">Karl-May-Spiele Bad Segeberg 2027</div>
+<div class="slab abs" style="left:0;right:0;top:128px;text-align:center;font-size:124px;line-height:1.06;color:${C.cream};text-shadow:7px 7px 0 #6a240e,0 12px 28px rgba(0,0,0,.5)">Einsteigen.<br>Zurücklehnen.</div>
 <div class="dust2" style="left:-120px;top:890px;width:560px;height:230px;opacity:.9"></div>
 <div class="dust2" style="left:-60px;top:830px;width:420px;height:210px;opacity:.7"></div>
 <div class="dust2" style="left:150px;top:980px;width:380px;height:130px;opacity:.7"></div>
@@ -132,13 +132,11 @@ ${cactus(1005, 1100, 170, "#0d0610")}
 </svg>
 <div class="lab abs shadow" style="left:0;right:0;top:64px;text-align:center;color:${C.cream}">Karl-May-Spiele Bad Segeberg 2027</div>
 <div class="slab abs" style="left:0;right:0;top:96px;text-align:center;font-size:150px;color:${C.cream};text-shadow:8px 8px 0 #7a2e12,0 0 40px rgba(255,190,90,.55)">Das ist drin.</div>
-<div class="pole" style="left:96px;top:290px;width:44px;height:800px;border-radius:6px"></div>
-${pl("Busreise ab/bis Erfurt", 60, 292, 900, -1.6)}
-${pl("2 Nächte in Bad Oldesloe", 60, 412, 880, 1.2)}
-${pl("Halbpension", 60, 532, 620, -1)}
-${pl("Eintritt zu den Karl-May-Spielen", 60, 652, 960, 1.4)}
-<div class="abs" style="left:40px;top:${1150 - 20}px;width:760px;height:40px;border-radius:50%;background:radial-gradient(ellipse,rgba(0,0,0,.8),rgba(0,0,0,0) 70%)"></div>
-<img class="busf" src="${busClean}" style="left:${b.left}px;top:${b.top}px;width:${b.w}px">
+<div class="pole" style="left:96px;top:360px;width:44px;height:780px;border-radius:6px"></div>
+${pl("Busreise ab/bis Erfurt", 60, 372, 900, -1.6)}
+${pl("2 Nächte in Bad Oldesloe", 60, 562, 880, 1.2)}
+${pl("Halbpension", 60, 752, 620, -1)}
+${pl("Eintritt zu den Karl-May-Spielen", 60, 942, 960, 1.4)}
 ${grain(.34)}`);
 }
 
