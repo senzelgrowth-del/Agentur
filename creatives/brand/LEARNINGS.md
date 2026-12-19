@@ -8,6 +8,7 @@ Verbindlich für alle künftigen Creatives und Posts. Ergänzt `STYLEGUIDE.md`. 
 - **Pro Creative festhalten,** woraus jede Gestaltungsentscheidung abgeleitet ist (Daten, Board-Regel oder Feedback).
 - **Immer zuerst eine Vorschau im Chat** (Kontaktbogen, auch auf 375 px Breite). Erst nach Freigabe fertigstellen und mit Download-Button ins Board. Bis dahin höchstens Status „Entwurf“.
 - **Vor jeder Ausgabe die Board-Regeln gegenprüfen:** Preis immer mit „ab“, kein „p. P.“, Text höchstens etwa 20 % der Fläche, 1:1 bevorzugt, in der Preis-Bubble höchstens ein Benefit. Preis-Bubble nie am unteren Rand: etwa 6 bis 8 % der Bildhöhe Abstand nach unten, nicht zu hoch und ohne Motiv, Schiffsspitze oder Gesichter zu verdecken (Regel des Kunden, 19.12.2026).
+- **Posting-Takt im Content-Plan:** eigene Reisen (Hamburg Hafengeburtstag, Karl May) je 1 Post pro Woche, alle anderen Reisen (z. B. Spartacus, Schlager-Seereise, Olsenbande) je höchstens 1 Post alle 2 Wochen (Regel des Kunden, 19.12.2026).
 
 ## 1. Arbeitsablauf
 1. **Landingpage zuerst lesen** (starshine-emotions.com, freigeschaltet in der Umgebung „Agentur“) und jede Aussage im Bild und im Text dagegen prüfen. Nichts erfinden: keine Uhrzeiten, keine Knappheit („Plätze begrenzt“), keine unbestätigten Leistungen (z. B. „Bühnenplätze“ bei Karl May).
