@@ -85,6 +85,7 @@ Zentrale Ablage für Meta-Ads-Creatives, organische Posts und alle Reise-Infos d
 ## Design-Vorgaben aus dem Kunden-Feedback
 
 **Allgemein**
+- **Gestaltung nur auf Basis von Daten und Erfahrung** (Zahlen der bisherigen Ads, Board-Regeln, Kunden-Feedback), nichts erfinden. Fehlen die Zahlen, beim Kunden anfordern. **Erst Vorschau im Chat, nach Freigabe fertigstellen und ins Board.** Details: `brand/LEARNINGS.md`, Abschnitt 0.
 - Format: Ads in **4:5 (1080 × 1350)** und bei Bedarf **1:1 (1080 × 1080)**.
 - **Das Foto soll den meisten Platz einnehmen.**
 - **Wenig Text, gut lesbar.** Die kleinste Schrift liegt bei etwa 26 px oder mehr.

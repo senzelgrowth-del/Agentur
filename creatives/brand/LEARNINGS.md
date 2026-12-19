@@ -2,6 +2,13 @@
 
 Verbindlich für alle künftigen Creatives und Posts. Ergänzt `STYLEGUIDE.md`. Stand: 24.11.2026.
 
+## 0. Arbeitsweise (Regel des Kunden, 19.12.2026)
+- **Gestaltung nur auf Basis von Daten und Erfahrung.** Grundlage sind die Zahlen der bisherigen Ads (Klickrate, Kosten pro Ergebnis, Werbeanzeigenmanager), die Regeln im Kampagnen-Board und dieses Kunden-Feedback. Nichts frei erfinden.
+- **Fehlen die Zahlen, fragen:** Export aus dem Werbeanzeigenmanager oder Screenshots der besten Ads anfordern, bevor gestaltet wird.
+- **Pro Creative festhalten,** woraus jede Gestaltungsentscheidung abgeleitet ist (Daten, Board-Regel oder Feedback).
+- **Immer zuerst eine Vorschau im Chat** (Kontaktbogen, auch auf 375 px Breite). Erst nach Freigabe fertigstellen und mit Download-Button ins Board. Bis dahin höchstens Status „Entwurf“.
+- **Vor jeder Ausgabe die Board-Regeln gegenprüfen:** Preis immer mit „ab“, kein „p. P.“, Text höchstens etwa 20 % der Fläche, 1:1 bevorzugt, in der Preis-Bubble höchstens ein Benefit.
+
 ## 1. Arbeitsablauf
 1. **Landingpage zuerst lesen** (starshine-emotions.com, freigeschaltet in der Umgebung „Agentur“) und jede Aussage im Bild und im Text dagegen prüfen. Nichts erfinden: keine Uhrzeiten, keine Knappheit („Plätze begrenzt“), keine unbestätigten Leistungen (z. B. „Bühnenplätze“ bei Karl May).
 2. **Erst das Konzept, dann die Gestaltung:** Pro Post festlegen, welche Idee er hat, welche Handlung er auslöst und warum er auf Instagram und Facebook funktioniert. Nicht einfach ein Banner mit Text belegen.
