@@ -141,4 +141,26 @@ ${pl("Halbpension", 60, 924, 640, 1.4, 52)}
 ${grain(.34)}`);
 }
 
+{ // 9b · Das ist drin. (Foto-Variante, real life): Arena-Foto vollflächig, ruhige Liste mit Haken
+  const row = (t, y, big = false) => `<div class="row abs" style="top:${y}px"><b></b><span style="font-size:${big ? 56 : 50}px">${t}</span></div>`;
+  add("post-km-9b-das-ist-drin-foto", `
+body{background:#1b1240}
+.ph{position:absolute;inset:0;background:url(${kmimg("arena-tag.jpg")}) 18% 50%/auto 1350px no-repeat;filter:contrast(1.06) saturate(1.05)}
+.sh{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(20,10,40,.5) 0%,rgba(20,10,40,.1) 24%,rgba(20,10,40,.3) 44%,rgba(20,10,40,.72) 60%,rgba(20,10,40,.8) 100%)}
+.row{left:80px;right:60px;display:flex;align-items:center;gap:28px;color:#fffaf0;text-shadow:0 2px 4px rgba(0,0,0,.6)}
+.row span{font-family:Roboto;font-weight:700;line-height:1.15}
+.row b{flex:none;width:58px;height:58px;border-radius:50%;background:#f2b632;position:relative}
+.row b:after{content:"";position:absolute;left:19px;top:10px;width:14px;height:28px;border:solid #2b1a12;border-width:0 7px 7px 0;transform:rotate(42deg)}`,
+`<div class="ph"></div><div class="sh"></div>
+${credit("right:12px;top:30%")}
+<div class="lab abs shadow" style="left:0;right:0;top:52px;text-align:center;font-size:38px;color:${C.cream}">Karl-May-Spiele Bad Segeberg 2027</div>
+<div class="slab abs" style="left:0;right:0;top:132px;text-align:center;font-size:150px;color:${C.cream};text-shadow:6px 6px 0 #7a2e12,0 4px 30px rgba(0,0,0,.5)">Das ist drin.</div>
+${row("Eintritt zu den Karl-May-Spielen", 640, true)}
+${row("Busreise ab/bis Erfurt", 770)}
+${row("2 Nächte in Bad Oldesloe", 880)}
+${row("Halbpension", 990)}
+<div class="lab abs shadow" style="left:0;right:0;top:1178px;text-align:center;font-size:44px;color:#ffd896">Jetzt Platz sichern</div>
+${grain(.12)}`);
+}
+
 await render(posts, out);
