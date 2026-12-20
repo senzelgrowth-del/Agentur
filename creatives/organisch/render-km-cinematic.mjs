@@ -118,7 +118,7 @@ ${grain(.3)}`);
 }
 { // 9 · Das ist drin. : Dämmerung, Wegweiser aus Holz, Bus mit Scheinwerferkegel
   const b = bw(70, 690, 1150);
-  const pl = (t, x, y, w, r) => `<div class="plank" style="left:${x}px;top:${y}px;width:${w}px;transform:rotate(${r}deg);clip-path:polygon(0 0,calc(100% - 56px) 0,100% 50%,calc(100% - 56px) 100%,0 100%)"><i></i>${t}</div>`;
+  const pl = (t, x, y, w, r, fs = 50) => `<div class="plank" style="left:${x}px;top:${y}px;width:${w}px;height:112px;font-size:${fs}px;color:#fffaf0;transform:rotate(${r}deg);clip-path:polygon(0 0,calc(100% - 56px) 0,100% 50%,calc(100% - 56px) 100%,0 100%)"><i></i>${t}</div>`;
   add("post-km-9-das-ist-drin", CSS2 + `body{background:linear-gradient(to bottom,#1b1240 0%,#4a2468 34%,#a8416a 58%,#f08a4a 76%)}
 .moon{position:absolute;left:850px;top:90px;width:120px;height:120px;border-radius:50%;box-shadow:inset -26px -6px 0 0 #fff0c8;filter:drop-shadow(0 0 22px rgba(255,235,180,.7))}
 .beam{position:absolute;left:${b.hx}px;top:${b.hy - 120}px;display:none;width:${1100 - b.hx}px;height:250px;background:linear-gradient(90deg,rgba(255,240,190,.75),rgba(255,235,170,.18) 70%,rgba(255,235,170,0));clip-path:polygon(0 46%,100% 0,100% 100%,0 54%);filter:blur(5px);mix-blend-mode:screen}
@@ -133,10 +133,11 @@ ${cactus(1005, 1100, 170, "#0d0610")}
 <div class="lab abs shadow" style="left:0;right:0;top:52px;text-align:center;font-size:38px;color:${C.cream}">Karl-May-Spiele Bad Segeberg 2027</div>
 <div class="slab abs" style="left:0;right:0;top:132px;text-align:center;font-size:150px;color:${C.cream};text-shadow:8px 8px 0 #7a2e12,0 0 40px rgba(255,190,90,.55)">Das ist drin.</div>
 <div class="pole" style="left:96px;top:360px;width:44px;height:780px;border-radius:6px"></div>
-${pl("Busreise ab/bis Erfurt", 60, 372, 900, -1.6)}
-${pl("2 Nächte in Bad Oldesloe", 60, 562, 880, 1.2)}
-${pl("Halbpension", 60, 752, 620, -1)}
-${pl("Eintritt zu den Karl-May-Spielen", 60, 942, 960, 1.4)}
+${pl("Eintritt zu den Karl-May-Spielen", 40, 372, 1000, -1.4, 53)}
+${pl("Busreise ab/bis Erfurt", 60, 556, 900, 1.2)}
+${pl("2 Nächte in Bad Oldesloe", 60, 740, 880, -1, 52)}
+${pl("Halbpension", 60, 924, 640, 1.4, 52)}
+<div class="lab abs shadow" style="left:0;right:0;top:1182px;text-align:center;font-size:44px;color:#ffd896">Jetzt Platz sichern</div>
 ${grain(.34)}`);
 }
 
