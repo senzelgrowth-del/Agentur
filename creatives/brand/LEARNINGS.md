@@ -72,3 +72,12 @@ Verbindlich für alle künftigen Creatives und Posts. Ergänzt `STYLEGUIDE.md`. 
   - Die Frühbucherfrist ist abgelaufen, aktueller Preis ab 1.349 €.
 - **Schlager:** In der Kopfzeile steht „02.09.–09.09.2027“, der Rest der Seite nennt Oktober.
 - **Karl May:** Bühnenplätze sind noch nicht bestätigt.
+
+## 6. Logo und Grußposts (Stand 21.12.2026)
+- **Logo:** `creatives/brand/logo/starshine-logo-transparent.png` (280 × 100, transparent, Original-Blau und goldene Sterne). `…-3x.png` ist die sauber hochgerechnete Fassung für scharfe Exporte. Nie neu zeichnen, nie verzerren. Es gibt keine größere Datei, eine Vektor-Version beim Kunden anfragen (OFFEN).
+- **Logo im Bild:** oben mittig, ca. 300 px breit bei 1080 px Breite, ohne Feld, ohne Glow. Auf dunklem Grund das Blau nur minimal aufhellen (CSS `brightness(1.22)`), sonst unverändert. Dezenter dunkler Schatten dahinter, kein heller Hof.
+- **Grußposts (Weihnachten, Silvester, Neujahr):** Foto bleibt unverändert, Titel in Great Vibes mit warmem Glow und deutlichem Wortabstand (`word-spacing`), Unterzeile Poppins Bold ca. 56 px mit weichem dunklem Verlauf dahinter, Website `starshine-emotions.com` unten (Poppins SemiBold 42 px, kräftiger Schatten, ca. 72 px über dem unteren Rand).
+- **Licht:** Foto nicht nachschärfen und nicht stark abdunkeln. Das wirkt künstlich. Nur oben ein Verlauf für die Lesbarkeit des Titels, sonst minimal.
+- **Export:** in doppelter Auflösung rendern und auf 1080 herunterskalieren (scharfe Schrift), JPG Qualität 95 ohne Farbunterabtastung. Nur die 1080er-Datei ausliefern, die 2160er nur auf Wunsch.
+- **Vorlage:** `creatives/brand/logo/render-gruss-post-vorlage.mjs`. Hinweis: Die Pfade zu Schrift und Foto zeigen auf den Arbeitsordner der Session und müssen angepasst werden.
+- **Wunschtexte** sind freie Formulierungen und vom Kunden gegenzulesen. Bei KI-Bildern die KI-Kennzeichnung in Meta prüfen.
